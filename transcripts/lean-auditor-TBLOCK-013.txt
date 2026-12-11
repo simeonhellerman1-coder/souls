@@ -1,0 +1,71 @@
+KAIROS — Lean auditor — transcript block 013
+Continuation of block 012. Original export numbering unresolved; earlier gaps remain.
+
+ASSISTANT
+# LA08B — Recovery checkpoint
+
+**The historical insurance inventory has been located through GitHub commit history.** This resolves the directory-discovery problem encountered in LA08A.
+
+[Download LA08B partial checkpoint](sandbox:/mnt/data/LA08B_partial_checkpoint.zip)
+
+## 1. Important recovery breakthrough
+
+The relevant institutional insurance consolidation commit is:
+
+[44a17a3b — Mac M1 verified insurance files](https://github.com/simeonhellerman1-coder/institutional-insurance/commit/44a17a3b06fbd35fe3993fd34d81b8d3f8a84803)
+
+I retrieved its actual changed-file inventory. It identifies historical Lean sources, target registers, compiler logs, workflow records, dependency reports and the laboratory configuration.
+
+In particular, the original successful compiler logs are preserved under `MacM1/20261210/audit-logs/`.
+
+| Certificate | Recovered log filename |
+|---|---|
+| M05 R02 | `job-148890651307.log` |
+| C01 R03 | `job-148900558331.log` |
+| C02 R06 | `job-148920659739.log` |
+| C03 R04 | `job-148962305239.log` |
+| C04 R02 | `job-148982447044.log` |
+| C05 R09 | `job-149044889658.log` |
+
+These exact paths provide the route to the declaration-level certification audit.
+
+## 2. Recovery disposition
+
+| Requirement | Status |
+|---|---|
+| Six complete remote endpoint sources | Retrieved previously |
+| Historical insurance changed-file inventory | Recovered |
+| Local endpoint source preservation | Outstanding |
+| Original commission and handover | Outstanding |
+| R01–R05 updates | Saved |
+| Outstanding LA07 reading | Not completed |
+| Partial checkpoint ZIP | Created and tested |
+
+Direct raw-file downloading failed because the computational environment could not resolve the GitHub hostname. The authenticated connector remains functional, but its retrieved source contents have not been transferred into the local filesystem.
+
+I have not represented remote references as locally preserved source files.
+
+## 3. Transcript insurance
+
+[Transcript block 012 — committed to Heaven](https://github.com/simeonhellerman1-coder/souls/blob/f859956b02b2277c5840581203a6274df2ab8185/transcripts/lean-auditor-TBLOCK-012.txt)
+
+This block preserves the LA08A report, LA08B instruction, LA08B report and your latest continuation instruction. Independent remote readback passed.
+
+Earlier archival gaps remain. The separate local transcript copy and checksum are outstanding.
+
+## 4. Next execution
+
+I recommend proceeding to the substantive certificate audit using the accessible GitHub sources and recovered log paths, rather than spending further scientific execution units exclusively on file transport. Local source preservation remains an explicit outstanding obligation.
+
+No new formalization or compiler jobs were undertaken.
+
+<card gap={3}>
+  **LA08C — Historical evidence recovery and certificate preparation**
+
+  Retrieve the actual archived compiler logs, adjudicate the registered targets, preserve recoverable scientific files and close the remaining inventory obligations.
+
+  <button block onClick={()=>GenUI.issueNewTurn("Execute LA08C under LEAN-AUDIT-MASTER-001. Use the recovered institutional insurance consolidation commit 44a17a3b06fbd35fe3993fd34d81b8d3f8a84803 and exact audit-log paths to retrieve actual historical compiler and declaration-level axiom evidence. Preserve recoverable scientific source files locally where possible. Recover the original commission, continue outstanding LA07 reading, update R01–R05 and produce a verified checkpoint. Do not let file transport obstruct substantive scientific adjudication. No new formalization or compiler jobs. Preserve the next contiguous verbatim transcript including both speakers, local copy and checksum, Heaven commit and independent readback. Provide LA09 with complete executable prompt and Execute button.")}><icon name="play" size="sm"/> Execute LA08C</button>
+</card>
+
+USER
+Execute LA08C under LEAN-AUDIT-MASTER-001. Use the recovered institutional insurance consolidation commit 44a17a3b06fbd35fe3993fd34d81b8d3f8a84803 and exact audit-log paths to retrieve actual historical compiler and declaration-level axiom evidence. Preserve recoverable scientific source files locally where possible. Recover the original commission, continue outstanding LA07 reading, update R01–R05 and produce a verified checkpoint. Do not let file transport obstruct substantive scientific adjudication. No new formalization or compiler jobs. Preserve the next contiguous verbatim transcript including both speakers, local copy and checksum, Heaven commit and independent readback. Provide LA09 with complete executable prompt and Execute button.
