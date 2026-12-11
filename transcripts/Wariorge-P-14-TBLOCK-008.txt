@@ -1,0 +1,6 @@
+TBLOCK-008 preserved privately.
+Path: Wariorge-P-14/transcripts/TBLOCK-008.txt
+Commit: 5063bf6dd47b0b928f614baefbdb214dcda617e5
+Blob: ed65e4ca3032d5814e47d15ca5aaed7ec610f4d9
+Exact readback: true
+Boundary: LC01B2 R02 verification instruction.
