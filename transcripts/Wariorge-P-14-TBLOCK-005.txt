@@ -1,0 +1,7 @@
+TBLOCK-005 — incremental transcript preserved privately to protect unpublished research.
+Private path: Wariorge-P-14/transcripts/TBLOCK-005.txt
+Commit: 966e200a915498613d0ff6eb136d1c4897fc2054
+Blob: 534c84f785c53d3799c57fb22c2df6c577756162
+Exact text readback: true
+Boundary: latest user instruction to retrieve LC01B2 R01.
+UI controls represented by labels; raw tool records not included.
