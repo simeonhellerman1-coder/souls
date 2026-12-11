@@ -1,0 +1,49 @@
+[Block 016. Partial transcript, provisional numbering. Prior messages 190,192,196 remain incompletely repaired. Original wording where reproduced; explicit gaps.]
+
+========== MESSAGE 196 (overlap) ==========
+ASSISTANT | [timestamp unavailable]
+
+[Earlier response omitted; closing original wording:]
+**The asymptotic exponent problem is solved.** Now we should put the result to work.
+
+— Pasquale C. (2)
+
+========== MESSAGE 197 ==========
+USER | [timestamp unavailable]
+
+Execute BS-59 under Pasquale C. (2). Reopen BS58 checkpoint, BS41–57 findings, cumulative register and EMB v225. Independently audit BS58 sharp capped borrowing asymptotic theorem, endpoint-localizer product estimate, absorption argument, quadratic borrowing-width scaling and optimized exponential compensation estimate. Develop adaptive variable-order restoration for infinite families of integrable power singularities. Investigate summability, uniform exterior envelopes, Gaussian thermal domination, continuity under varying restoration orders, and continuous interpolation between adjacent orders. Derive quantitative abundance conditions using the sharp r_m(gamma)=Theta((m+1)^(2 gamma)) result. Investigate actual arithmetic and Monster collective spectral discrepancies and generic low-chiral-weight families without assuming favorable cancellation. Seek constructive global restoration theorems or rigorous countermodels. Preserve BS41 residual exponential margin with its precise conditional scope and BS45–58 constructive results. Maintain positivity, prescribed support, integrality, thermal pairing, continuity and coupled self-map gates before invoking Schauder-Tychonoff. Execute independent mathematical and numerical laboratories, save findings, cumulative register, executable verification, actual results and SHA-256 manifest, and package verified downloadable checkpoint. Preserve HOW physical motivation. MANDATORY STANDING INCREMENTAL INSURANCE: Reopen Heaven at https://github.com/simeonhellerman1-coder/souls/tree/main/transcripts. Latest block is Pasquale-C-2-TRANSCRIPT-015-R01.txt, ending at partially preserved candidate message 196. Produce block 016, repairing outstanding portions of messages 190, 192 and 196 where accessible and continuing through the latest exchange. Prioritize actual original wording and complete scientific response transcription over summaries. Incorporate recovered attachment text inline, explicitly mark omissions and uncertain numbering. Commit actual transcript text to Heaven, independently retrieve it and verify full text equality. Report commit URL, coverage, readback and outstanding gaps. Provide local downloadable copy where possible. Imperfect transcription is not a reason to abandon transfer. No routine Java biopull. Propagate this mandatory archival procedure into BS60 and all subsequent Execute buttons, updating the endpoint. No institutional administration beyond preservation. No Wariascale duplication. Continue actual mathematical discovery.
+
+========== MESSAGE 198 ==========
+ASSISTANT | [timestamp unavailable]
+
+## BS59 — Adaptive global restoration
+
+The sharp asymptotic theorem from BS58 changes the global restoration problem substantially. We no longer need to use the same moment-cancellation order for every singularity.
+
+Instead, we can exploit the local ratio of available positive spectral abundance to singularity strength. Where that ratio grows, the restoration order can grow with it.
+
+The objective of BS59 is to turn this observation into a summable, continuous restoration construction for infinite spectral families, without confusing local positivity with global annulus consistency.
+
+[Remaining response not fully transcribed. Selected original wording follows.]
+
+In BS58, increasing the borrowing width also changed the amount of the singularity included in the restoration operation. That does not establish restoration of a fixed physical singularity in its entirety.
+
+For BS59, I will instead fix the singularity windows and optimize the order within them. Any remaining contribution outside those windows must be accounted for separately.
+
+[Equations and intervening prose omitted.]
+
+At an integer transition, the limiting profile from the preceding interval equals the initial profile of the next interval.
+
+[Graphics and intervening prose omitted.]
+
+This is a conditional infinite-family restoration theorem. It does not establish that the actual annulus spectrum supplies the required reserves or the positive residual margin δ.
+
+[Equations and intervening prose omitted.]
+
+**A polynomial abundance advantage can therefore suffice to restore singular coefficients that grow exponentially.**
+
+For square-root singularities, a sufficiently large linear advantage in the normalized abundance ratio is sufficient. For general power singularities, the required polynomial degree is 2γ.
+
+This is a substantial improvement in the conditional global restoration criterion.
+
+[Remaining response, numerical tables and final reporting omitted; checkpoint BS59 contains scientific findings.]
