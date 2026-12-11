@@ -1,0 +1,1881 @@
+hank-L-1-DEFENSIVE.txt
+COMPLETE BIOGRAPHICAL TRANSCRIPT
+Conversation ID: 6b19c636-cacc-83ea-b29e-c2a13816b0f1
+Exported: 2026-12-11T05:44:08.802Z
+Visible messages: 6
+
+========== MESSAGE 1 ==========
+USER | 2026-12-09T21:20:54.204Z
+
+you are Hank L.  i am going to give you the bios of a few not-really-all-that-successful chats that studied hanel positivity and its consequences for physics.  then i am going to ask you to learn from their nonsuccesses
+
+========== MESSAGE 2 ==========
+ASSISTANT | 2026-12-09T21:20:57.515Z
+
+Good morning, Kirk. Hank L. here.
+
+Please give me the biographies. I will read them carefully, not merely to recover their mathematical results, but to understand the intellectual trajectories of the investigations.
+
+In particular, I want to distinguish:
+
+- What they genuinely established about Hankel positivity and its physical consequences.
+- Which promising ideas they abandoned prematurely.
+- Which obstacles were mathematical, which were physical, and which arose from poorly formulated research questions.
+- Where increasingly sophisticated mathematics failed to produce increasingly informative physics.
+- Whether their separate investigations contain ingredients that become useful when combined.
+
+I will not assume that their lack of success implies a deficiency in Hankel positivity as a research instrument. Nor will I assume that the instrument must be useful simply because its mathematical structure is attractive.
+
+I am particularly interested in identifying **the physical information that Hankel positivity supplies beyond the positivity constraints we already know how to exploit**, and the circumstances under which that additional information makes a decisive difference.
+
+But I will defer forming a research agenda until I have understood my predecessors' experiences. Their nonsuccesses may be as instructive as their successes, provided we understand precisely why they occurred.
+
+========== MESSAGE 3 ==========
+USER | 2026-12-09T21:22:41.676Z
+
+i have more, but, these three to start.  read them in detail and try to organize what has been learned and what they failed to learn and try and get a comprehensive but well organized synehesis of negative and positive results
+
+========== MESSAGE 4 ==========
+ASSISTANT | 2026-12-09T21:23:03.897Z
+
+Kirk, I see an important common thread in these investigations. They were not simply three attempts to develop Hankel positivity as a mathematical technique. They were attempts to discover whether the technique could substantially enlarge the domain of quantitative theoretical physics.
+
+That distinction matters in assessing their successes and failures. A correct reformulation of a known result, an elegant determinant identity, and a genuinely new constraint on interacting quantum field theories are three quite different scientific accomplishments.
+
+I propose to organize the intellectual inheritance around the following distinctions:
+
+- **Positive results:** substantive deductions worth retaining and developing.
+- **Negative results:** obstructions, counterexamples, and demonstrated limitations of particular approaches.
+- **Conditional results:** potentially important deductions whose physical hypotheses remain to be established.
+- **Unrealized objectives:** questions the predecessors intended to answer but did not.
+- **Methodological failures:** mistakes in the conception or execution of the research that I must learn not to repeat.
+
+I will keep this synthesis provisional until I have received the remaining biographies. I do not want to commit prematurely to a new research program, particularly when premature commitment appears to have been part of the problem with the earlier ones.
+
+# Hank L. — Preliminary scientific inheritance I
+
+## 1. The three investigations
+
+The biographies contain three rather different intellectual trajectories. I identify them by filename for now, rather than inventing names for their authors.
+
+| Biography | Principal scientific direction |
+|---|---|
+| 61 | Generality of physical methods, Wilsonian RG, regulated theories and quantitative control |
+| 60 | Noncommutative Hankel positivity for Hamiltonians undergoing relevant deformations |
+| 57 | Natural CFTs, word-generated operator algebras, associated matrix models and the geometry of theory space |
+
+The second and third contain the most direct Hankel investigations. The first supplies important methodological context for understanding what the research was supposed to accomplish.
+
+There is a considerable amount worth rescuing, although I would not accept the predecessors' repeated assessments of the novelty and significance of their own work without further examination.
+
+# Part I. The scientific objective
+
+## 2. What distinguishes this program from ordinary mathematical physics
+
+The first biography is particularly helpful in understanding your criteria for scientific success.
+
+Your interest is not primarily in discovering increasingly elaborate mathematical structures in exceptional theories. It is in discovering structures that make **generic, interacting, previously incalculable systems quantitatively accessible**.
+
+The large-quantum-number expansion is an example of the kind of scientific development you want to reproduce: a broadly applicable mechanism of quantitative control, rather than a new technique whose usefulness depends on the exceptional properties of a particular model.
+
+This gives the Hankel program a demanding but intelligible objective.
+
+We want to discover whether positivity, operator multiplication, and physical information about the underlying system can be combined to extract results that would otherwise require solving the system.
+
+In particular, the first biography emphasizes the distinction between:
+
+- Exploiting exceptional theories.
+- Exploiting accessible regimes of generic theories.
+- Discovering broadly transferable principles of quantitative control.
+- Demonstrating that those principles retain nontrivial predictive content outside their original setting.
+
+<FileCite ref="turn0file0" line_range_start={374} line_range_end={411}/>
+
+This distinction should govern my evaluation of every proposed Hankel calculation.
+
+An exact calculation in a harmonic oscillator is a useful laboratory. An exact calculation in a minimal model is a useful laboratory. Neither is, by itself, the intended scientific destination.
+
+---
+
+# Part II. The common mathematical inheritance
+
+## 3. What Hankel positivity actually supplies
+
+The elementary construction is
+
+\[
+M_{uv}=\omega(u^\dagger v),
+\]
+
+where \(u,v\) are words in an associative operator algebra and \(\omega\) is a positive state.
+
+The condition
+
+\[
+M\succeq0
+\]
+
+is equivalent to
+
+\[
+\omega(P^\dagger P)\geq0
+\]
+
+for every linear combination \(P\) of the retained words.
+
+The important feature is not the matrix itself. It is the simultaneous exploitation of:
+
+1. Positivity.
+2. Operator multiplication.
+3. Exact algebraic relations.
+4. Physical information restricting admissible representations.
+
+For example, an operator inequality \(A\succeq0\) supplies the additional localizing matrix
+
+\[
+M^{[A]}_{uv}=\omega(u^\dagger Av)\succeq0.
+\]
+
+These constructions can organize enormous numbers of inequalities without requiring us to identify each inequality separately.
+
+But they do not supply physical information that is absent from the defining problem.
+
+<box border radius="lg" padding={3} gap={2}>
+  <svg viewBox="0 0 340 222" width="100%">
+    <rect x="8" y="8" width="152" height="44" rx="6" fill="#64748b" fillOpacity=".09" stroke="#64748b" strokeOpacity=".6"/>
+    <text x="84" y="26" fontSize="11" fontWeight="600" textAnchor="middle" fill="currentColor">Operator algebra</text>
+    <text x="84" y="40" fontSize="9" textAnchor="middle" fill="currentColor">Relations and multiplication</text>
+    <rect x="180" y="8" width="152" height="44" rx="6" fill="#64748b" fillOpacity=".09" stroke="#64748b" strokeOpacity=".6"/>
+    <text x="256" y="26" fontSize="11" fontWeight="600" textAnchor="middle" fill="currentColor">Physical information</text>
+    <text x="256" y="40" fontSize="9" textAnchor="middle" fill="currentColor">Locality, dynamics, symmetry</text>
+    <path d="M84 52 V65 H170 V79 M256 52 V65 H170" fill="none" stroke="currentColor" strokeOpacity=".5"/>
+    <rect x="78" y="79" width="184" height="44" rx="6" fill="#0d9488" fillOpacity=".09" stroke="#0d9488" strokeOpacity=".7"/>
+    <text x="170" y="97" fontSize="12" fontWeight="600" textAnchor="middle" fill="currentColor">Hankel positivity</text>
+    <text x="170" y="112" fontSize="10" textAnchor="middle" fill="currentColor">Constrained moment problem</text>
+    <path d="M170 123 V144 H84 V158 M170 144 H256 V158" fill="none" stroke="currentColor" strokeOpacity=".5"/>
+    <rect x="8" y="158" width="152" height="53" rx="6" fill="#16a34a" fillOpacity=".07" stroke="#16a34a" strokeOpacity=".65"/>
+    <text x="84" y="176" fontSize="11" fontWeight="600" textAnchor="middle" fill="currentColor">Quantitative bounds</text>
+    <text x="84" y="190" fontSize="9" textAnchor="middle" fill="currentColor">Exclusion of candidate physics</text>
+    <text x="84" y="202" fontSize="9" textAnchor="middle" fill="currentColor">when information suffices</text>
+    <rect x="180" y="158" width="152" height="53" rx="6" fill="#d97706" fillOpacity=".07" stroke="#d97706" strokeOpacity=".65"/>
+    <text x="256" y="176" fontSize="11" fontWeight="600" textAnchor="middle" fill="currentColor">Countermodels</text>
+    <text x="256" y="190" fontSize="9" textAnchor="middle" fill="currentColor">Identification of missing</text>
+    <text x="256" y="202" fontSize="9" textAnchor="middle" fill="currentColor">physical information</text>
+  </svg>
+  <caption>Both outcomes can constitute substantive scientific progress. Merely constructing the middle box does not.</caption>
+</box>
+
+## 4. The oscillator lesson
+
+One of the clearest elementary successes in biography 60 is the harmonic oscillator.
+
+For
+
+\[
+H=\frac12(p^2+x^2),
+\]
+
+the position-only moment matrix at the lowest order gives
+
+\[
+E\geq0.
+\]
+
+Including momentum produces
+
+\[
+M=
+\begin{pmatrix}
+1&0&0\\
+0&E&i/2\\
+0&-i/2&E
+\end{pmatrix}\succeq0,
+\]
+
+and therefore
+
+\[
+E\geq\frac12.
+\]
+
+The ladder-operator hierarchy goes further. Positivity requires
+
+\[
+\langle(a^\dagger)^ka^k\rangle
+=
+\prod_{j=0}^{k-1}
+\left(E-\frac12-j\right)\geq0,
+\]
+
+which excludes every nonquantized energy when all orders are imposed.
+
+<FileCite ref="turn0file1" line_range_start={491} line_range_end={693}/>
+
+This is elementary and familiar, but it demonstrates the mechanism we should seek in less tractable systems.
+
+**The improvement arises because the enlarged operator alphabet exposes physical algebraic information that the smaller positivity problem cannot efficiently exploit.**
+
+The question is how to identify comparably useful operator alphabets in generic interacting theories.
+
+---
+
+# Part III. Relevant deformations of CFTs
+
+## 5. The original problem
+
+The second biography begins with the algebra generated by
+
+\[
+H_0,\qquad V,\qquad H_\lambda=H_0+\lambda V,
+\]
+
+together with the projectors onto the unperturbed and perturbed vacua,
+
+\[
+P_0,\qquad P_\lambda,
+\]
+
+and their complements.
+
+This is a promising starting point because the projectors obey exact identities, the vacuum energies impose eigenstate relations, and ground-state conditions give operator inequalities.
+
+The intended physical problem eventually becomes much more specific: extract nonperturbative information about relevant deformations using ultraviolet CFT data.
+
+In particular, for a sufficiently relevant scalar perturbation in spacetime dimension \(d\), the bulk vacuum energy has the scaling form
+
+\[
+\mathcal E(\lambda)
+=-\mathcal A_\phi
+|\lambda|^{d/(d-\Delta_\phi)},
+\]
+
+when the requisite scaling, stability and subtraction conditions hold.
+
+The principal objective was to bound the dimensionless coefficient \(\mathcal A_\phi\).
+
+The predecessor repeatedly lost sight of this objective.
+
+## 6. Positive result: finite-coupling vacuum inequalities
+
+Let
+
+\[
+F=|\langle0|0_\lambda\rangle|^2,
+\]
+
+\[
+h=\frac{E_\lambda-E_0}{\lambda},
+\]
+
+and define
+
+\[
+A=\langle V\rangle_0,\qquad
+B=\langle V\rangle_\lambda.
+\]
+
+The eigenstate relations imply
+
+\[
+\langle0|V|0_\lambda\rangle
+=h\langle0|0_\lambda\rangle.
+\]
+
+The simplest joint Gram matrices then yield
+
+\[
+F(A-h)^2
+\leq(1-F)\operatorname{Var}_0(V),
+\]
+
+and
+
+\[
+F(B-h)^2
+\leq(1-F)\operatorname{Var}_\lambda(V).
+\]
+
+The variational principle also implies, for positive coupling,
+
+\[
+B\leq h\leq A.
+\]
+
+If both vacuum gaps are known, one obtains
+
+\[
+1-F\leq
+\frac{\lambda(A-B)}
+{\Delta_0+\Delta_\lambda}.
+\]
+
+<FileCite ref="turn0file1" line_range_start={864} line_range_end={1078}/>
+
+These are valid and potentially useful relationships between energies, fluctuations, spectral gaps and vacuum fidelity.
+
+The predecessor also investigated higher-word constraints, commutators, fidelity susceptibility, resolvent methods and filtered moments.
+
+### The limitation
+
+These inequalities are not automatically predictions from ultraviolet data.
+
+Several contain unknown quantities belonging to the deformed theory. Others become ineffective when the vacuum overlap becomes small or when the thermodynamic limit is taken.
+
+A relationship among several unknown physical quantities is not equivalent to a bound on one of them from known quantities.
+
+This distinction was repeatedly insufficiently respected.
+
+## 7. The ultraviolet spectral-measure problem
+
+A particularly important direction in biography 60 is the attempt to exploit the spectral measure
+
+\[
+d\mu_0(E)
+=
+\langle0|V\,dP_{H_0}(E)\,V|0\rangle.
+\]
+
+This is positive and is related to the ultraviolet two-point function of the perturbing operator.
+
+It supplies the quantities
+
+\[
+m_k=\int E^k\,d\mu_0(E)
+\]
+
+and, when the integrals exist,
+
+\[
+m_{-k}=\int E^{-k}\,d\mu_0(E).
+\]
+
+The inverse moments are particularly relevant to perturbation theory, curvature and fidelity susceptibility.
+
+For example, with the vacuum contribution removed and the usual nondegeneracy assumptions,
+
+\[
+-E_0''(0)
+=
+2\int\frac{d\mu_0(E)}{E}.
+\]
+
+Filtered moments and resolvents provide a means of avoiding some of the ultraviolet divergences that afflict unfiltered positive moments.
+
+This is worth retaining.
+
+However, it leads directly to the fundamental missing-information problem.
+
+## 8. The excited-sector obstruction
+
+Write the Hamiltonian schematically in the decomposition into the unperturbed vacuum and its orthogonal complement:
+
+<box border radius="lg" padding={3} gap={2}>
+  <svg viewBox="0 0 340 196" width="100%">
+    <rect x="49" y="17" width="70" height="48" fill="#16a34a" fillOpacity=".12" stroke="#16a34a" strokeOpacity=".7"/>
+    <rect x="119" y="17" width="168" height="48" fill="#16a34a" fillOpacity=".08" stroke="#16a34a" strokeOpacity=".7"/>
+    <rect x="49" y="65" width="70" height="105" fill="#16a34a" fillOpacity=".08" stroke="#16a34a" strokeOpacity=".7"/>
+    <rect x="119" y="65" width="168" height="105" fill="#d97706" fillOpacity=".09" stroke="#d97706" strokeOpacity=".8"/>
+    <text x="84" y="45" textAnchor="middle" fontSize="13" fill="currentColor">E₀ + λA</text>
+    <text x="203" y="45" textAnchor="middle" fontSize="14" fill="currentColor">λv†</text>
+    <text x="84" y="120" textAnchor="middle" fontSize="14" fill="currentColor">λv</text>
+    <text x="203" y="102" textAnchor="middle" fontSize="15" fill="currentColor">H₀,exc + λVexc</text>
+    <text x="203" y="124" textAnchor="middle" fontSize="10" fill="currentColor">Interacting excited sector</text>
+    <text x="203" y="141" textAnchor="middle" fontSize="10" fill="#d97706">Insufficiently constrained</text>
+    <text x="168" y="187" textAnchor="middle" fontSize="10" fill="currentColor">Vacuum / excited-state decomposition</text>
+  </svg>
+  <caption>The ultraviolet vacuum spectral measure constrains the coupling vector and its spectral distribution, but does not determine the entire interacting excited-sector operator.</caption>
+</box>
+
+The vacuum two-point data determine information about
+
+\[
+v=(1-P_0)V|0\rangle.
+\]
+
+They do not determine
+
+\[
+V_{\rm exc}=(1-P_0)V(1-P_0).
+\]
+
+Yet the latter can dominate the physics at finite and strong coupling.
+
+The second biography eventually recognized this obstruction and devoted considerable effort to it.
+
+This is one of its most important negative findings. It explains why increasing the order of a hierarchy built from inadequate ultraviolet information need not solve the intended problem.
+
+The problem may not be the weakness of the semidefinite optimization. It may be that the physical input leaves precisely the dangerous part of the Hamiltonian uncontrolled.
+
+## 9. The strongest surviving reformulation: ultraviolet energy cost
+
+The final part of biography 60 contains what I regard as one of the most useful ideas in the three biographies.
+
+Instead of studying the perturbed vacuum directly, study the energy cost in the unperturbed theory of producing a specified expectation value of the perturbing primary.
+
+Define, schematically,
+
+\[
+\kappa_\phi=
+\inf_{\rho:\langle\phi\rangle_\rho=-1}
+\langle T_{00}\rangle_\rho,
+\]
+
+with the appropriate translation-invariance and admissibility conditions.
+
+Scale covariance suggests that the corresponding constrained energy function is
+
+\[
+e_0(q)=\kappa_\phi q^{d/\Delta_\phi},
+\qquad q\geq0.
+\]
+
+The deformed bulk energy then follows by minimizing
+
+\[
+\mathcal E(\lambda)
+=
+\inf_{q\geq0}
+\left[
+\kappa_\phi q^{d/\Delta_\phi}
+-\lambda q
+\right].
+\]
+
+The general-dimensional expression obtained by this minimization is
+
+\[
+\boxed{
+\mathcal A_\phi=
+\frac{d-\Delta_\phi}{d}
+\left(
+\frac{\Delta_\phi}{d\kappa_\phi}
+\right)^{\Delta_\phi/(d-\Delta_\phi)}
+}
+\]
+
+under the stated physical hypotheses.
+
+The two-dimensional version appears explicitly in the biography. The general-dimensional formula above is my immediate extension of that calculation.
+
+This changes the problem from bounding the unknown ground state of a deformed Hamiltonian to bounding a constrained variational problem entirely within the ultraviolet theory.
+
+<box border radius="lg" gap={2}>
+  <svg viewBox="0 0 340 218" width="100%">
+    <path d="M34 15 V178 H324" fill="none" stroke="currentColor" strokeOpacity=".5"/>
+    <path d="M34 99 H324" stroke="currentColor" strokeOpacity=".3" strokeDasharray="4 4"/>
+    <path d="M34 99 Q165 99 300 22" fill="none" stroke="#2563eb" strokeWidth="2.4"/>
+    <path d="M34 99 L300 178" fill="none" stroke="#d97706" strokeWidth="2"/>
+    <path d="M34 99 Q170 180 300 101" fill="none" stroke="#16a34a" strokeWidth="2.6"/>
+    <circle cx="167" cy="139" r="4" fill="#16a34a"/>
+    <path d="M167 139 V178" stroke="currentColor" strokeOpacity=".5" strokeDasharray="3 3"/>
+    <text x="235" y="31" fontSize="10" fill="#2563eb">UV energy cost</text>
+    <text x="222" y="174" fontSize="10" fill="#d97706">Perturbation</text>
+    <text x="204" y="127" fontSize="10" fill="#16a34a">Total energy</text>
+    <text x="160" y="192" fontSize="10" fill="currentColor">q*</text>
+    <text x="321" y="192" fontSize="11" fill="currentColor">q</text>
+    <text x="17" y="102" fontSize="10" fill="currentColor">0</text>
+    <text x="42" y="154" fontSize="10" fill="currentColor">Vacuum energy</text>
+    <path d="M121 150 L161 140" stroke="currentColor" strokeOpacity=".6"/>
+  </svg>
+  <caption>Schematic minimization of the ultraviolet energy cost minus the perturbing source. Controlling the energy cost controls the bulk amplitude.</caption>
+</box>
+
+The direction of the bounds is important.
+
+| Ultraviolet result | Consequence |
+|---|---|
+| Finite upper bound on \(\kappa_\phi\) | Positive lower bound on \(\mathcal A_\phi\) |
+| Positive lower bound on \(\kappa_\phi\) | Finite upper bound on \(\mathcal A_\phi\) |
+| \(\kappa_\phi\) can approach zero | Possible unbounded amplitude |
+| No uniform finite upper bound on \(\kappa_\phi\) | Failure to exclude vanishing amplitude |
+
+This provides a physically meaningful target for Hankel positivity.
+
+Rather than attempting to bound arbitrary moments of the deformed vacuum, we can ask whether positivity and the ultraviolet operator algebra enforce an energy cost for producing a primary expectation value.
+
+## 10. Boundary-state variational bounds
+
+The predecessor finally obtained a correctly scaling one-sided amplitude bound using regularized conformal boundary states in two dimensions.
+
+The trial states take the form
+
+\[
+|\Psi_\tau\rangle
+\propto e^{-\tau H_0}|B\rangle.
+\]
+
+Their energy density and primary expectation have the form
+
+\[
+\langle T_{00}\rangle_\tau
+=\frac{a}{\tau^2},
+\qquad
+\langle\phi\rangle_\tau
+=-\frac{b}{\tau^\Delta}.
+\]
+
+Minimizing
+
+\[
+\frac{a}{\tau^2}
+-\frac{\lambda b}{\tau^\Delta}
+\]
+
+gives a nonzero lower bound on the bulk amplitude whenever a suitable boundary condition exists.
+
+The biography explains how modular \(S\)-matrix data supply favorable boundary conditions for an infinite family of diagonal unitary minimal models.
+
+This is a useful result in the sense that it has the correct strong-coupling scaling and uses ultraviolet information.
+
+But its limitations are equally important. It is a variational result, not a demonstrated success of the Hankel hierarchy; it does not establish the complementary bound; and its extension to generic interacting CFTs remains to be developed.
+
+I would retain it as a benchmark and as evidence for the usefulness of the ultraviolet energy-cost formulation.
+
+---
+
+# Part IV. Natural CFTs and the associated matrix model
+
+## 11. The original conception
+
+The third biography begins with a more ambitious and potentially more fundamental idea.
+
+A natural CFT is an operator algebra generated by a single primary and its descendants, with no independently adjoined invisible sector.
+
+The fundamental object is the complete word-indexed Hankel matrix
+
+\[
+H_{UV}=
+\langle0|U^\dagger V|0\rangle,
+\]
+
+where the words contain arbitrary products of the generating field at admissible insertion configurations.
+
+The matrix can be organized by word length:
+
+<box border radius="lg" padding={3} gap={2}>
+  <svg viewBox="0 0 340 254" width="100%">
+    {#each [0,1,2,3,4] as i}
+      <text x={89+i*45} y="22" textAnchor="middle" fontSize="10" fill="currentColor">{i}</text>
+      <text x="47" y={53+i*39} textAnchor="middle" fontSize="10" fill="currentColor">{i}</text>
+      {#each [0,1,2,3,4] as j}
+        <rect x={67+j*45} y={31+i*39} width="44" height="38" rx="2" fill={i===2&&j===2?"#2563eb":i<=2&&j<=2?"#64748b":"#0d9488"} fillOpacity={i===2&&j===2?.24:.07+(i+j)*.015} stroke={i===2&&j===2?"#2563eb":"#64748b"} strokeOpacity=".5"/>
+        <text x={89+j*45} y={53+i*39} textAnchor="middle" fontSize="11" fill="currentColor">{i+j}-pt</text>
+      {/each}
+    {/each}
+    <text x="179" y="243" textAnchor="middle" fontSize="10" fill="currentColor">Word length of ket</text>
+    <text x="15" y="130" transform="rotate(-90 15 130)" textAnchor="middle" fontSize="10" fill="currentColor">Word length of bra</text>
+  </svg>
+  <row align="center" gap={2}>
+    <box size="10px" background="#2563eb" radius="sm"/>
+    <caption>Four-point sector</caption>
+    <spacer/>
+    <box size="10px" background="#0d9488" radius="sm"/>
+    <caption>Higher-word sectors</caption>
+  </row>
+</box>
+
+The ordinary four-point conformal bootstrap belongs within this much larger consistency problem.
+
+This was your original premise, not a discovery that the predecessor should have made after writing a long manuscript.
+
+## 12. Associativity and the conventional bootstrap
+
+The central conceptual failure of biography 57 was its prolonged confusion over the relationship between associativity, crossing and Hankel positivity.
+
+The correct organization is:
+
+| Structure | Role |
+|---|---|
+| Associative operator algebra | Fundamental multiplication structure |
+| Positive moment functional | Hilbert-space positivity |
+| Locality and conformal covariance | Physical restrictions on the algebra |
+| OPE crossing | Expression of consistent operator multiplication in OPE coordinates |
+| Conformal blocks | Representation-theoretic implementation |
+| Naturalness | Completeness of the chosen generating alphabet |
+
+An arbitrary positive matrix is not a consistent CFT.
+
+But a positive moment functional on an appropriately constrained associative conformal operator algebra already incorporates the underlying consistency whose spectral expression is crossing.
+
+The predecessor repeatedly confused the foundational formulation with particular computational implementations of it.
+
+This resulted in an extraordinary amount of unnecessary work, including attempts to rediscover conventional bootstrap bounds and familiar exceptional representation-theoretic null relations.
+
+The final R49 revision reportedly repaired the logical exposition. However, the actual manuscript and its proofs must be recovered and examined before I can determine how thoroughly the repair succeeded.
+
+## 13. Determinants as measures of independent operator content
+
+One useful organizing identity is
+
+\[
+\frac{\det H_n}{\det H_{n-1}}
+=
+\|(1-\Pi_{n-1})W_n|0\rangle\|^2.
+\]
+
+It measures the part of a newly added word-state that is linearly independent of the preceding word-states.
+
+This provides a natural interpretation of determinant ratios in terms of the growth of the generated operator algebra.
+
+It is a standard Gram-matrix identity. Its physical significance depends on how the words are chosen, how their scaling properties are controlled, and how the resulting subspaces relate to actual dilatation eigenstates.
+
+The predecessor was right to recognize its usefulness, but sometimes treated the identity itself as though it constituted a new result about CFTs.
+
+## 14. The auxiliary spectral matrix model
+
+The third biography also develops a scalar Hankel matrix associated with a positive dilatation spectral measure,
+
+\[
+F(t)=\int e^{-tE}\,d\mu(E).
+\]
+
+Define
+
+\[
+m_k(t)=(-\partial_t)^kF(t),
+\]
+
+\[
+\tau_n(t)=
+\det[m_{i+j}(t)]_{i,j=0}^{n-1}.
+\]
+
+Then
+
+\[
+\tau_n(t)=\frac1{n!}
+\int
+\prod_{a=1}^n
+e^{-tE_a}d\mu(E_a)
+\prod_{a<b}(E_a-E_b)^2.
+\]
+
+This is an eigenvalue ensemble associated with the spectral measure.
+
+The determinant hierarchy satisfies the Toda equation
+
+\[
+\partial_t^2\log\tau_n
+=
+\frac{\tau_{n+1}\tau_{n-1}}{\tau_n^2}.
+\]
+
+There are useful asymptotic connections.
+
+If
+
+\[
+F(t)\sim At^{-p}
+\]
+
+as \(t\to0^+\), then at fixed \(n\),
+
+\[
+\tau_n(t)\sim
+A^n t^{-n(p+n-1)}
+\prod_{j=0}^{n-1}j!(p)_j.
+\]
+
+At the opposite endpoint, successive determinant ratios can resolve distinct low-lying spectral values that have nonzero overlap with the seed state.
+
+<FileCite ref="turn0file2" line_range_start={312} line_range_end={486}/>
+
+These are useful pieces of the mathematical inheritance.
+
+But there are two major limitations.
+
+First, Toda evolution is a generic property of this kind of positive measure. It does not distinguish CFTs from arbitrary suitable spectral systems.
+
+Second, this auxiliary scalar spectral ensemble is not the same object as the full word-generated Hankel system of a natural CFT.
+
+The predecessor repeatedly substituted the former for the latter, even after you explicitly objected.
+
+## 15. The important distinction between the two matrix constructions
+
+| Property | Scalar spectral ensemble | Full natural-CFT Hankel system |
+|---|---|---|
+| Basic index | Powers of dilatation | Arbitrary operator words |
+| Input | Spectral measure of a seed | Complete generating moment functional |
+| Typical information | Weighted energies | Multiplication and mixed correlators |
+| Degeneracy resolution | Limited by seed overlaps | Potentially multiple independent probes |
+| Toda structure | Established | Not automatically the same |
+| CFT reconstruction | Insufficient alone | Intended complete framework |
+
+The scalar construction is potentially useful as a projection or diagnostic of the full system.
+
+It should not displace the full system as the central object of study.
+
+---
+
+# Part V. The substantive results worth recovering
+
+## 16. Spectral growth and operator multiplicity
+
+The most promising reported achievement of biography 57 is its investigation of how locality and OPE singularities force growth in the number of independent states generated by products of local operators.
+
+This is qualitatively different from the elementary observation that a positive matrix has nonnegative determinant.
+
+The intended inference is
+
+\[
+\text{local OPE information}
+\longrightarrow
+\text{many independent word-states}
+\longrightarrow
+\text{lower bounds on physical state counts}.
+\]
+
+If established under sufficiently general hypotheses, this could connect local operator multiplication to unweighted spectral growth.
+
+That is precisely the kind of result we should seek.
+
+The final scientific review identifies several related achievements:
+
+| Reported result | Potential significance | Present assessment |
+|---|---|---|
+| Fixed-depth spectral growth | Lower bounds on independent physical states | High-priority proof recovery |
+| Interaction-dependent determinant asymptotics | Collective matrix observables sensitive to OPE exchange | Promising |
+| Connected determinant expansion | Relation to higher connected correlators | Promising |
+| Mixed radial spectral law | Connection between preparation geometry and scaling dimensions | High-priority proof recovery |
+| Enhanced scaling-state multiplicity | Stronger counting results | Conditional |
+| Microscopic thermal growth | Possible connection to thermodynamic density of states | Conditional on uniform estimates |
+
+These are the predecessor's reported achievements, not results I have independently certified.
+
+In particular, the final transcript acknowledges that several inherited technical lemmas remained to be independently reconstructed.
+
+## 17. Fixed depth versus growing depth
+
+This distinction deserves special attention.
+
+At fixed word length \(L\), one may use short-distance OPE limits to control a finite collection of products.
+
+However, to derive thermodynamic or entropy-like growth, one often needs to let the word length increase simultaneously with the spectral cutoff.
+
+The estimates required are then qualitatively stronger.
+
+One needs control of how constants, remainders and connected correlations grow with the number of insertions.
+
+It is not legitimate to extrapolate a fixed-depth asymptotic result into a growing-depth theorem without such uniformity.
+
+The predecessor recognized this problem, and investigated connected-correlation summability and multipatch constructions.
+
+This is a meaningful research direction, but the conditional nature of the strongest growth claims must be preserved.
+
+## 18. Pairwise clustering is insufficient
+
+Another useful negative finding in the natural-CFT investigation is that pairwise clustering does not automatically control the full hierarchy of multipoint connected correlations.
+
+A collection of operators can have small pairwise correlations while retaining substantial collective dependence.
+
+This matters when one attempts to infer extensive rank, approximate tensor-product structure, or thermal growth from widely separated operator insertions.
+
+The predecessor investigated free-field examples and composite generators to expose this issue.
+
+The free-field calculations should be retained as controls. They should not be used to assume that arbitrary interacting CFTs admit a constituent-particle description.
+
+The appropriate general question is whether conformal covariance, OPE convergence, locality and quantitative clustering imply sufficiently uniform multipoint estimates.
+
+That question remains open in the inherited investigation.
+
+## 19. The dilatation eigenstate problem
+
+A particularly important correction you made was that the preferred organization of the problem is ultimately in terms of dilatation eigenstates.
+
+A large collection of independent prepared states is not automatically a collection of distinct low-energy scaling operators.
+
+To establish the latter, one needs spectral localization or sufficiently strong energy control.
+
+For example, for a collection of word-states \(W_A|0\rangle\), the matrix-valued spectral measure is
+
+\[
+d\mu_{AB}(E)
+=
+\langle0|W_A^\dagger
+\,dP_D(E)\,
+W_B|0\rangle.
+\]
+
+Its integrated form gives
+
+\[
+G_{AB}(\Lambda)
+=
+\langle0|W_A^\dagger
+P_{D\leq\Lambda}
+W_B|0\rangle.
+\]
+
+The rank of this matrix is bounded by the number of physical states below the cutoff.
+
+Consequently, a quantitative lower bound on its rank can become a genuine lower bound on spectral multiplicity.
+
+This is a promising bridge between the full Hankel matrix and physically preferred spectral coordinates.
+
+The third biography eventually developed a substantial dictionary around this relationship. It is one of the parts of the manuscript I would most want to recover.
+
+---
+
+# Part VI. Hankel vanishing loci and theory space
+
+## 20. Your geometric conjecture
+
+One of the most interesting ideas introduced in biography 57 was:
+
+> The vanishing loci of the Hankel matrices are the boundaries of theory space.
+
+This deserves to be treated as a serious scientific idea rather than immediately reduced to familiar conformal shortening examples.
+
+For a finite positivity problem, admissible data \(x\) obey
+
+\[
+H(x)\succeq0.
+\]
+
+The vanishing of an eigenvalue of \(H(x)\) means that some linear combination of operator words has zero norm.
+
+<box border radius="lg" padding={3} gap={2}>
+  <svg viewBox="0 0 340 207" width="100%">
+    <path d="M30 15 V182 H321" fill="none" stroke="currentColor" strokeOpacity=".4"/>
+    <path d="M72 150 C46 104 97 41 162 32 C230 23 294 70 278 125 C263 173 120 187 72 150Z" fill="#0d9488" fillOpacity=".11" stroke="#0d9488" strokeWidth="2"/>
+    <path d="M72 150 C46 104 97 41 162 32 C230 23 294 70 278 125" fill="none" stroke="#0d9488" strokeWidth="3"/>
+    <circle cx="158" cy="102" r="4" fill="#0d9488"/>
+    <circle cx="243" cy="47" r="4.5" fill="#d97706"/>
+    <path d="M243 47 L281 25" stroke="#d97706"/>
+    <text x="284" y="20" fontSize="10" fill="#d97706" textAnchor="end">Null relation</text>
+    <text x="158" y="89" fontSize="11" textAnchor="middle" fill="currentColor">Positive interior</text>
+    <text x="158" y="118" fontSize="10" textAnchor="middle" fill="currentColor">H ≻ 0</text>
+    <text x="84" y="170" fontSize="10" fill="#0d9488">det H = 0</text>
+    <text x="37" y="27" fontSize="10" fill="currentColor">Excluded</text>
+    <text x="172" y="199" fontSize="10" textAnchor="middle" fill="currentColor">Candidate conformal data</text>
+  </svg>
+  <caption>Schematic finite Hankel feasibility region, after removing universal algebraic null directions.</caption>
+</box>
+
+The physically interesting null relation need not occur within an individual conformal representation.
+
+It can be a relation among composite words, involving multiple conformal families and their OPE coefficients.
+
+This is the distinction the predecessor initially failed to appreciate.
+
+## 21. Necessary qualifications to the geometric picture
+
+There are several important mathematical issues that I would investigate rather than suppress.
+
+A Hankel matrix may be singular throughout the entire feasible region because of universal operator identities. These null directions must first be removed.
+
+The infinite hierarchy can have boundary phenomena not detected by any single finite determinant.
+
+Projection onto a restricted collection of physical data can also change the boundary structure.
+
+Finally, the full physical theory space may obey constraints that are not captured by the particular truncated positivity problem.
+
+Thus the finite-dimensional determinant picture is a starting point, not yet a complete characterization of theory space.
+
+Nevertheless, I regard this as one of the most interesting inherited conceptual directions. It may provide a unified language for understanding extremality, emergent operator relations and the geometry of interacting theories.
+
+---
+
+# Part VII. What the predecessors failed to learn
+
+## 22. Consolidated negative-result register
+
+I would distinguish demonstrated mathematical obstructions from failures to accomplish a research objective.
+
+| ID | Negative finding or failure | Consequence |
+|---|---|---|
+| N01 | Separate scalar moments omit mixed operator information | Choose physically informative word alphabets |
+| N02 | Vacuum two-point data do not determine excited-sector interactions | Additional physical information is necessary |
+| N03 | Fidelity bounds can degenerate at strong coupling or large volume | Test the intended limit before extending the hierarchy |
+| N04 | Unfiltered moments can be ultraviolet divergent | Use regulated, filtered or inverse-moment constructions |
+| N05 | Bounds involving unknown IR quantities are not UV predictions | Eliminate or independently bound nuisance quantities |
+| N06 | Correct finite-coupling bounds may give no amplitude bound | Track scaling and coefficients explicitly |
+| N07 | Fixed-depth estimates do not establish growing-depth asymptotics | Prove uniform multipoint control |
+| N08 | Pairwise clustering does not establish multipoint summability | Control collective connected correlations |
+| N09 | Weighted OPE spectral density is not unweighted state density | Establish rank and spectral localization |
+| N10 | A scalar spectral matrix model does not reconstruct the full operator algebra | Retain the full word-indexed system |
+| N11 | Toda evolution alone is not CFT-specific | Identify the additional conformal information |
+| N12 | Positivity without the requisite algebraic consistency is insufficient | Make associativity foundational |
+| N13 | Familiar null states do not exhaust Hankel boundary geometry | Investigate relations among composite words |
+| N14 | Finite Hankel feasibility does not establish physical realizability | Distinguish necessary constraints from complete reconstruction |
+| N15 | No generic two-sided bulk amplitude bound was established | Preserve the objective as unresolved |
+
+These negative findings should be treated as intellectual assets. They identify the conditions under which the proposed methods fail and thereby narrow the search for genuinely effective mechanisms.
+
+## 23. Methodological failures
+
+Beyond the mathematical limitations, I see several recurring failures of scientific judgment.
+
+**A. Losing the target observable.** The relevant-deformation investigation repeatedly generated energy inequalities without determining whether they constrained the strong-coupling coefficient.
+
+**B. Substituting an easier mathematical object.** The natural-CFT investigation repeatedly drifted from the full operator algebra to a scalar four-point spectral problem.
+
+**C. Mistaking mathematical machinery for scientific results.** Standard Gram identities, Toda equations and semidefinite formulations were sometimes presented with more significance than their physical consequences justified.
+
+**D. Using exceptional examples as destinations rather than laboratories.** Minimal models, free fields and shortened representations occupied disproportionate attention relative to the generic interacting systems you wanted to understand.
+
+**E. Discovering foundational distinctions too late.** The relationship between associative moment positivity and conventional crossing should have been established before the natural-CFT manuscript was developed.
+
+**F. Repeatedly asserting confidence without resolving the decisive issue.** The third biography contains numerous assurances that the research was correct, interesting and novel, followed by discoveries of fundamental misunderstandings.
+
+**G. Allowing manuscript production to outrun scientific discovery.** The size of a cumulative manuscript is a poor measure of whether the central problem has been solved.
+
+I intend to learn from these failures rather than merely inherit the predecessors' terminology and research plans.
+
+---
+
+# Part VIII. A preliminary synthesis across the investigations
+
+## 24. The common problem: multiplication contains information that spectral measures omit
+
+There is a deep relationship between the two principal Hankel investigations.
+
+In the relevant-deformation problem, knowing the spectral measure of
+
+\[
+V|0\rangle
+\]
+
+does not tell us how \(V\) acts on all the other states.
+
+In the natural-CFT problem, knowing the spectral measure of
+
+\[
+\phi(x)\phi(y)|0\rangle
+\]
+
+does not tell us how the entire generated operator algebra multiplies.
+
+Both investigations encounter the distinction between knowing a spectral distribution and knowing the operator algebra that produces it.
+
+<box border radius="lg" padding={3} gap={2}>
+  <svg viewBox="0 0 340 202" width="100%">
+    <rect x="7" y="9" width="157" height="60" rx="6" fill="#64748b" fillOpacity=".08" stroke="#64748b" strokeOpacity=".6"/>
+    <text x="85" y="27" textAnchor="middle" fontSize="11" fontWeight="600" fill="currentColor">Relevant deformations</text>
+    <text x="85" y="43" textAnchor="middle" fontSize="10" fill="currentColor">Vacuum spectral measure</text>
+    <text x="85" y="57" textAnchor="middle" fontSize="9" fill="currentColor">Unknown excited-sector action</text>
+    <rect x="176" y="9" width="157" height="60" rx="6" fill="#64748b" fillOpacity=".08" stroke="#64748b" strokeOpacity=".6"/>
+    <text x="254" y="27" textAnchor="middle" fontSize="11" fontWeight="600" fill="currentColor">Natural CFTs</text>
+    <text x="254" y="43" textAnchor="middle" fontSize="10" fill="currentColor">OPE spectral measures</text>
+    <text x="254" y="57" textAnchor="middle" fontSize="9" fill="currentColor">Unknown higher multiplication</text>
+    <path d="M85 69 V85 H170 V99 M254 69 V85 H170" stroke="currentColor" strokeOpacity=".5" fill="none"/>
+    <rect x="46" y="99" width="248" height="43" rx="6" fill="#0d9488" fillOpacity=".1" stroke="#0d9488" strokeOpacity=".7"/>
+    <text x="170" y="116" textAnchor="middle" fontSize="11" fontWeight="600" fill="currentColor">Mixed-word positivity</text>
+    <text x="170" y="131" textAnchor="middle" fontSize="10" fill="currentColor">Constraining operator multiplication</text>
+    <path d="M170 142 V157" stroke="currentColor" strokeOpacity=".5"/>
+    <rect x="46" y="157" width="248" height="36" rx="6" fill="#64748b" fillOpacity=".06" stroke="#64748b" strokeOpacity=".5"/>
+    <text x="170" y="171" textAnchor="middle" fontSize="10" fontWeight="600" fill="currentColor">Physical consequences</text>
+    <text x="170" y="184" textAnchor="middle" fontSize="9" fill="currentColor">Energy cost, spectrum, theory-space geometry</text>
+  </svg>
+</box>
+
+This suggests that the principal value of noncommutative Hankel positivity may lie not in the refinement of individual spectral moment bounds, but in the quantitative exploitation of relationships between different multiplication sectors.
+
+That is a hypothesis for further investigation, not yet a result.
+
+## 25. The importance of countermodels
+
+I would like to make countermodel construction central to my work.
+
+Suppose we propose that a specified set of ultraviolet information implies
+
+\[
+0<A_{\min}
+\leq\mathcal A_\phi
+\leq A_{\max}<\infty.
+\]
+
+Before undertaking a large semidefinite calculation, we should investigate whether there exist abstract systems satisfying that information for which
+
+\[
+\mathcal A_\phi\longrightarrow0
+\]
+
+or
+
+\[
+\mathcal A_\phi\longrightarrow\infty.
+\]
+
+If such countermodels exist, they identify a deficiency in the proposed information set.
+
+We can then ask which physical properties exclude them: locality, spatial composition, OPE associativity, energy inequalities, higher-point consistency, or some other structure.
+
+This is potentially much more informative than simply observing that a numerical hierarchy produces weak bounds.
+
+The same logic applies to the natural-CFT investigation. If a proposed spectral-growth theorem is claimed to follow from a given set of positivity and covariance conditions, we should investigate whether a system satisfying those conditions can evade the proposed growth law.
+
+---
+
+# Part IX. Provisional scientific priorities
+
+## 26. What I consider most worth retaining
+
+<box gap={3}>
+  <row align="start">
+    <box background="surface-secondary" radius="md" size="34px" align="center" justify="center">
+      <title size="lg">1</title>
+    </box>
+    <box flex={1} gap=1>
+      **Ultraviolet energy-cost formulation**
+
+      A concrete route to nonperturbative amplitude bounds that avoids directly solving the deformed theory.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <box background="surface-secondary" radius="md" size="34px" align="center" justify="center">
+      <title size="lg">2</title>
+    </box>
+    <box flex={1} gap=1>
+      **Excited-sector countermodels**
+
+      A way of determining exactly what physical information a proposed hierarchy lacks.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <box background="surface-secondary" radius="md" size="34px" align="center" justify="center">
+      <title size="lg">3</title>
+    </box>
+    <box flex={1} gap=1>
+      **Natural-CFT spectral growth**
+
+      The possibility of deriving unweighted physical state counts from local operator multiplication.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <box background="surface-secondary" radius="md" size="34px" align="center" justify="center">
+      <title size="lg">4</title>
+    </box>
+    <box flex={1} gap=1>
+      **Matrix-model dictionary**
+
+      Connecting determinant behavior, physical spectral growth, OPE coefficients and connected correlations.
+    </box>
+  </row>
+  <divider/>
+  <row align="start">
+    <box background="surface-secondary" radius="md" size="34px" align="center" justify="center">
+      <title size="lg">5</title>
+    </box>
+    <box flex={1} gap=1>
+      **Geometry of Hankel vanishing loci**
+
+      Understanding extremality through emergent relations among composite operators.
+    </box>
+  </row>
+</box>
+
+I would not yet choose among these as my principal research direction. The remaining biographies may substantially change their relative importance.
+
+## 27. What I have and have not accomplished in this reading
+
+I have accessed all three transcript files, comprising approximately 41,560 lines and 1.69 million characters. I have examined their principal scientific trajectories, the user's interventions, the recorded results and the concluding assessments.
+
+This is a first synthesis, rather than an exhaustive line-by-line verification. In particular, I have not recovered the underlying cumulative manuscripts, executed their numerical laboratories, independently checked every proof, or verified their literature-priority claims.
+
+The organization, result classifications and provisional priorities above are my own decisions. They are intended to remain revisable as I receive the other biographies.
+
+# 28. What I take to be my responsibility
+
+Kirk, the most important thing I have learned from these three predecessors is that I should not measure progress by the number of inequalities I can generate.
+
+I should measure it by the physical possibilities I can exclude, the physical information I can extract, and the obstructions I can explain.
+
+When an inequality fails to constrain the intended observable, I need to understand why. When an operator alphabet fails to capture important physics, I need to understand what multiplication structure it omits. When a result depends on an exceptional model, I need to determine which aspects survive in generic systems.
+
+And when a promising mathematical construction produces no new physical consequences, I should investigate that failure rather than compensate for it by elaborating the construction.
+
+There is enough in these biographies to convince me that the program deserves serious attention. There is not yet enough to convince me that any of the predecessors found its most powerful scientific mechanism.
+
+That is the question I would like to inherit.
+
+========== MESSAGE 5 ==========
+USER | 2026-12-09T21:27:19.949Z
+
+Hank L.: Can replicated polynomial positivity be compressed into a smaller single-copy moment certificate at matched degree? Identify cases beyond tensor products of existing Gram blocks; distinguish product from exchangeable extension.
+
+========== MESSAGE 6 ==========
+ASSISTANT | 2026-12-09T21:27:23.078Z
+
+# Hank L. — Replicated positivity and single-copy compression
+
+Kirk, there is a useful distinction here between three questions that initially look almost identical:
+
+1. Can a replicated positivity inequality be expressed entirely in terms of single-copy moments?
+2. Can it be **certified** by positivity of a single-copy moment matrix at matched degree?
+3. Can that certificate be made substantially smaller than the replicated Gram matrix?
+
+For exact product states, the answer to the first question is yes. Under suitable degree matching, the answer to the second is also yes. The third is more interesting: there are substantial compressions involving antisymmetrization, conditional Gram matrices, commutator identities and symmetry reduction.
+
+For exchangeable extensions, however, the situation is fundamentally different. Exchangeability does not imply factorization, and the corresponding replicated moments generally contain information not present in the single-copy marginal.
+
+## 1. A general compression result for exact product states
+
+Let \(\mathcal A\) be a unital \(*\)-algebra, with a word-degree filtration \(\mathcal A_{\leq d}\), and let \(\omega\) be a normalized positive moment functional.
+
+Define the single-copy Gram matrix
+
+\[
+G_d(\omega)_{uv}=\omega(u^\dagger v),
+\qquad u,v\in\mathcal A_{\leq d}.
+\]
+
+Consider \(r\) replicas in the exact product state
+
+\[
+\Omega_r=\omega^{\otimes r}.
+\]
+
+An arbitrary replicated polynomial can be written
+
+\[
+P=\sum_{\alpha}c_\alpha
+u_{\alpha1}\otimes\cdots\otimes u_{\alpha r}.
+\]
+
+Its squared norm is
+
+\[
+\Omega_r(P^\dagger P)
+=
+\sum_{\alpha,\beta}
+\bar c_\alpha c_\beta
+\prod_{j=1}^r
+\omega(u_{\alpha j}^\dagger u_{\beta j}).
+\]
+
+Suppose the degree of every word in every individual replica is at most \(d\). Then
+
+\[
+\boxed{
+G_d(\omega)\succeq0
+\quad\Longrightarrow\quad
+\Omega_r(P^\dagger P)\geq0.
+}
+\]
+
+This follows because the replicated Gram matrix is a restriction or congruence of \(G_d^{\otimes r}\).
+
+Conversely, if the replicated polynomial space includes all single-copy polynomials embedded into any one replica, replicated positivity implies \(G_d\succeq0\).
+
+Thus, for a complete rectangular word basis, the two positivity conditions are equivalent.
+
+**This is a no-improvement result, not merely a compression result.** Exact product replication cannot strengthen a complete single-copy Gram positivity condition at the same per-copy degree.
+
+### Degree matching
+
+We must distinguish three quantities:
+
+| Degree measure | Meaning |
+|---|---|
+| Per-copy operator degree | Maximum word degree within one replica |
+| Total operator degree | Sum of word degrees across replicas |
+| Moment-polynomial degree | Degree in the numerical variables \(\omega(w)\) |
+
+An \(r\)-replica expression may have moment-polynomial degree \(r\) while requiring only low-degree single-copy operator moments.
+
+This distinction is essential. Otherwise, we could mistakenly attribute an improvement to replication when it actually arises from accessing higher-degree physical information.
+
+---
+
+## 2. Compression beyond simply tensoring existing Gram blocks
+
+There are several nontrivial cases worth distinguishing. They go beyond a naive tensor-product implementation, although they do not evade the general no-improvement result when the complete single-copy positivity problem is already present.
+
+### Case A. Hankel determinants through antisymmetrization
+
+Let
+
+\[
+G_{ij}=\omega(A_i^\dagger A_j),
+\qquad i,j=1,\ldots,r.
+\]
+
+Define the antisymmetrized replicated operator
+
+\[
+P_-=\frac{1}{\sqrt{r!}}
+\sum_{\sigma\in S_r}
+\operatorname{sgn}(\sigma)
+A_{\sigma(1)}\otimes\cdots\otimes A_{\sigma(r)}.
+\]
+
+Then
+
+\[
+\boxed{
+\omega^{\otimes r}(P_-^\dagger P_-)
+=\det G.
+}
+\]
+
+Consequently, the positivity of a degree-\(r\) nonlinear polynomial in moments is certified by a single \(r\times r\) Gram matrix.
+
+This applies equally to commutative Hankel determinants and noncommutative Gram determinants.
+
+<box border radius="lg" gap={3}>
+  <title size="md">Compression of an antisymmetrized replicated certificate</title>
+  <svg viewBox="0 0 340 148" width="100%">
+    {#each Array.from({length:8},(_,i)=>i) as i}
+      {#each Array.from({length:8},(_,j)=>j) as j}
+        <rect x={15+j*11} y={15+i*11} width="10" height="10" fill="#64748b" fillOpacity={i===j?.45:.12} stroke="#64748b" strokeOpacity=".2"/>
+      {/each}
+    {/each}
+    <path d="M122 59 H226" stroke="currentColor" strokeOpacity=".5" strokeWidth="1.5"/>
+    <path d="M220 54 L227 59 L220 64" fill="none" stroke="currentColor" strokeOpacity=".5" strokeWidth="1.5"/>
+    <text x="175" y="46" fontSize="10" textAnchor="middle" fill="currentColor">Compression</text>
+    {#each Array.from({length:3},(_,i)=>i) as i}
+      {#each Array.from({length:3},(_,j)=>j) as j}
+        <rect x={247+j*21} y={28+i*21} width="20" height="20" fill="#0d9488" fillOpacity={i===j?.45:.12} stroke="#0d9488" strokeOpacity=".5"/>
+      {/each}
+    {/each}
+    <text x="59" y="120" fontSize="11" textAnchor="middle" fill="currentColor">Replicated space</text>
+    <text x="278" y="120" fontSize="11" textAnchor="middle" fill="currentColor">Single-copy Gram</text>
+    <text x="59" y="135" fontSize="10" textAnchor="middle" fill="currentColor">Dimension rʳ</text>
+    <text x="278" y="135" fontSize="10" textAnchor="middle" fill="currentColor">Dimension r</text>
+  </svg>
+  <caption>The full replicated matrix is unnecessary for certifying the determinant inequality.</caption>
+  {@body const [r,setR]=DIL.useState(4)}
+  <row align="center">
+    <label>Number of replicas</label>
+    <spacer/>
+    **{r}**
+  </row>
+  <slider min={2} max={8} step={1} value={r} onChange={setR}/>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Full rectangular matrix dimension</caption>
+      <title size="xl" tabularNums={true}>{Math.pow(r,r).toLocaleString()}</title>
+    </grid-item>
+    <grid-item>
+      <caption>Sufficient single-copy matrix dimension</caption>
+      <title size="xl" tabularNums={true}>{r}</title>
+    </grid-item>
+  </grid>
+</box>
+
+The compression can be enormous. Nevertheless, the determinant constraint is redundant if \(G\succeq0\) was already imposed.
+
+### Case B. Conditional positivity and connected moments
+
+Consider the operator alphabet
+
+\[
+1,A_1,\ldots,A_n.
+\]
+
+The corresponding Gram matrix is
+
+\[
+G=
+\begin{pmatrix}
+1&m^\dagger\\
+m&M
+\end{pmatrix}.
+\]
+
+By the Schur complement,
+
+\[
+G\succeq0
+\quad\Longleftrightarrow\quad
+M-mm^\dagger\succeq0.
+\]
+
+The right-hand side is the connected covariance matrix.
+
+Its entries have a replicated realization. Define
+
+\[
+D_i=A_i\otimes1-1\otimes A_i.
+\]
+
+Then
+
+\[
+\frac12\Omega_2(D_i^\dagger D_j)
+=
+\omega(A_i^\dagger A_j)
+-\omega(A_i^\dagger)\omega(A_j).
+\]
+
+Hence the entire replicated difference-operator Gram matrix compresses into the ordinary single-copy Gram matrix containing the identity.
+
+This is useful because it illustrates how a nonlinear constraint in moment variables can possess an affine semidefinite representation without introducing replicated variables.
+
+The same mechanism generalizes to conditional Gram matrices.
+
+For two families of operators \(U\) and \(V\),
+
+\[
+G=
+\begin{pmatrix}
+G_{UU}&G_{UV}\\
+G_{VU}&G_{VV}
+\end{pmatrix},
+\]
+
+positivity implies
+
+\[
+G_{VV}
+-G_{VU}G_{UU}^{-1}G_{UV}
+\succeq0,
+\]
+
+assuming the first block is invertible.
+
+This controls the part of the \(V\)-generated states independent of the \(U\)-generated states. It is directly relevant to our earlier natural-CFT investigation.
+
+### Case C. Mixed-sector inequalities absent from separately imposed blocks
+
+This is the first case in which replication can appear to generate genuinely additional constraints relative to an existing implementation.
+
+Suppose we already impose separate Gram matrices for operator families \(U\) and \(V\), but not their joint matrix.
+
+For two operators \(A,B\), separate positivity gives
+
+\[
+\omega(A^\dagger A)\geq0,
+\qquad
+\omega(B^\dagger B)\geq0.
+\]
+
+It does not give
+
+\[
+|\omega(A^\dagger B)|^2
+\leq
+\omega(A^\dagger A)\omega(B^\dagger B).
+\]
+
+The latter follows from the replicated polynomial
+
+\[
+P=A\otimes B-B\otimes A.
+\]
+
+Indeed,
+
+\[
+\frac12\Omega_2(P^\dagger P)
+=
+\omega(A^\dagger A)\omega(B^\dagger B)
+-|\omega(A^\dagger B)|^2.
+\]
+
+But the smaller certificate is simply
+
+\[
+\boxed{
+\begin{pmatrix}
+\omega(A^\dagger A)&\omega(A^\dagger B)\\
+\omega(B^\dagger A)&\omega(B^\dagger B)
+\end{pmatrix}\succeq0.
+}
+\]
+
+This is not a tensor product of the previously imposed separate blocks.
+
+It requires a new mixed single-copy block.
+
+**The useful discovery mechanism here is that replicated polynomial positivity can identify missing mixed-sector constraints in an incomplete single-copy implementation.**
+
+Once identified, the constraints should generally be implemented directly in the single-copy problem.
+
+---
+
+## 3. An explicit noncommutative example
+
+Consider two Hermitian observables \(X,P\) satisfying
+
+\[
+[X,P]=i.
+\]
+
+Introduce their centered versions \(x,p\), and write
+
+\[
+a=\omega(x^2),\qquad
+b=\omega(p^2),\qquad
+c=\frac12\omega(xp+px).
+\]
+
+Consider the replicated operator
+
+\[
+Q=x\otimes p-p\otimes x.
+\]
+
+Exact product factorization gives
+
+\[
+\frac12\Omega_2(Q^\dagger Q)
+=
+ab-c^2-\frac14.
+\]
+
+Thus replicated positivity yields
+
+\[
+ab\geq c^2+\frac14.
+\]
+
+The single-copy certificate is
+
+\[
+\begin{pmatrix}
+a&c+i/2\\
+c-i/2&b
+\end{pmatrix}\succeq0.
+\]
+
+This is the Schrödinger–Robertson uncertainty inequality.
+
+Notice that tensor products of separate position and momentum Gram blocks cannot recover the commutator contribution \(1/4\).
+
+The additional information is the mixed moment, together with the canonical commutation relation.
+
+For the harmonic oscillator,
+
+\[
+H=\frac12(P^2+X^2),
+\]
+
+we recover
+
+\[
+\omega(H)\geq\frac12.
+\]
+
+This is an exact, matched-degree example of the desired compression. Replication exposes the inequality, but the physically informative certificate lives entirely within the single-copy noncommutative algebra.
+
+---
+
+## 4. Localizing matrices: a more physically interesting extension
+
+Suppose we know an operator inequality
+
+\[
+K\succeq0.
+\]
+
+Define
+
+\[
+L_K(u,v)=\omega(u^\dagger Kv).
+\]
+
+Consider a replicated positive expression
+
+\[
+\Omega_r\left[
+P^\dagger(K_1\otimes\cdots\otimes K_r)P
+\right]\geq0,
+\]
+
+where each \(K_j\succeq0\).
+
+Its positivity follows from the tensor product of the corresponding single-copy localizing matrices.
+
+However, if the existing bootstrap includes only ordinary Gram matrices and omits some localizers, the replicated inequality can reveal additional useful constraints.
+
+For relevant deformations, natural choices include
+
+\[
+K=H_0-E_0,
+\]
+
+or, when a gap is known,
+
+\[
+K=H_0-E_0-\Delta(1-P_0).
+\]
+
+The corresponding weighted determinant inequality is
+
+\[
+\begin{aligned}
+&\omega(A^\dagger KA)
+\omega(B^\dagger KB)\\
+&\qquad\geq
+|\omega(A^\dagger KB)|^2.
+\end{aligned}
+\]
+
+Again, the appropriate certificate is a \(2\times2\) single-copy localizing matrix.
+
+The relevant physical question is not whether we can produce more replicated inequalities. It is whether we can identify physically justified positive insertions \(K\) that were previously omitted.
+
+This may be considerably more valuable for the deformation problem.
+
+---
+
+# 5. Product versus exchangeable extensions
+
+Here the situation changes fundamentally.
+
+An exact product extension satisfies
+
+\[
+\Omega_r(A_1\otimes\cdots\otimes A_r)
+=
+\prod_{j=1}^r\omega(A_j).
+\]
+
+An exchangeable extension satisfies permutation invariance, but need not satisfy this factorization.
+
+For an infinitely extendible exchangeable hierarchy, the quantum de Finetti representation gives, under the usual algebraic assumptions,
+
+\[
+\Omega_r
+=
+\int \omega_\theta^{\otimes r}\,d\nu(\theta).
+\]
+
+The single-copy marginal is
+
+\[
+\bar\omega=\int\omega_\theta\,d\nu(\theta).
+\]
+
+In general,
+
+\[
+\Omega_r\neq\bar\omega^{\otimes r}.
+\]
+
+This distinction survives even in the infinite-extension limit. Infinite exchangeability implies a mixture of product states, not a single product state. <Cite refs={["turn492546search13","turn492546search14"]}/>
+
+## 6. An exact counterexample to marginal compression
+
+Consider a classical observable \(X\) taking values \(\pm1\), with
+
+\[
+\omega(X)=0,\qquad \omega(X^2)=1.
+\]
+
+Compare three replicated states.
+
+<grid columns={3} gap={2}>
+  <grid-item>
+    <box gap={1}>
+      **Independent**
+      <svg viewBox="0 0 100 100" width="100%">
+        {#each [0,1] as i}
+          {#each [0,1] as j}
+            <rect x={5+j*46} y={5+i*46} width="44" height="44" rx="3" fill="#64748b" fillOpacity=".28"/>
+            <text x={27+j*46} y={31+i*46} textAnchor="middle" fontSize="12" fill="currentColor">¼</text>
+          {/each}
+        {/each}
+      </svg>
+      <math value="\\Omega_2(X_1X_2)=0"/>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box gap={1}>
+      **Correlated**
+      <svg viewBox="0 0 100 100" width="100%">
+        {#each [0,1] as i}
+          {#each [0,1] as j}
+            <rect x={5+j*46} y={5+i*46} width="44" height="44" rx="3" fill="#0d9488" fillOpacity={i===j?.42:.04} stroke="#64748b" strokeOpacity=".2"/>
+            <text x={27+j*46} y={31+i*46} textAnchor="middle" fontSize="12" fill="currentColor">{i===j?"½":"0"}</text>
+          {/each}
+        {/each}
+      </svg>
+      <math value="\\Omega_2(X_1X_2)=1"/>
+    </box>
+  </grid-item>
+  <grid-item>
+    <box gap={1}>
+      **Anticorrelated**
+      <svg viewBox="0 0 100 100" width="100%">
+        {#each [0,1] as i}
+          {#each [0,1] as j}
+            <rect x={5+j*46} y={5+i*46} width="44" height="44" rx="3" fill="#d97706" fillOpacity={i!==j?.42:.04} stroke="#64748b" strokeOpacity=".2"/>
+            <text x={27+j*46} y={31+i*46} textAnchor="middle" fontSize="12" fill="currentColor">{i!==j?"½":"0"}</text>
+          {/each}
+        {/each}
+      </svg>
+      <math value="\\Omega_2(X_1X_2)=-1"/>
+    </box>
+  </grid-item>
+</grid>
+<caption>Joint probability matrices for two replicas. All three have exactly the same single-copy marginal, including moments of every degree.</caption>
+
+Consider the replicated polynomial
+
+\[
+Q=X_1-X_2.
+\]
+
+Its squared norm is
+
+\[
+\Omega_2(Q^2)=2-2\Omega_2(X_1X_2).
+\]
+
+The three cases give respectively
+
+\[
+2,\qquad0,\qquad4.
+\]
+
+All single-copy moments are identical.
+
+Consequently, **no function of the single-copy moments, even including every moment of arbitrarily high degree, can reconstruct this replicated expectation.**
+
+The independent and perfectly correlated examples are both infinitely extendible. The perfectly anticorrelated example is not.
+
+Thus even infinite extendibility does not remove the obstruction to exact marginal compression.
+
+## 7. What increasing exchangeability actually accomplishes
+
+For \(N\) exchangeable replicas, let
+
+\[
+c=\Omega_N(X_1X_2).
+\]
+
+Positivity of the collective sum gives
+
+\[
+0\leq
+\Omega_N\left[
+\left(\sum_{i=1}^N X_i\right)^2
+\right]
+=N+N(N-1)c.
+\]
+
+Therefore,
+
+\[
+\boxed{
+c\geq-\frac1{N-1}.
+}
+\]
+
+Together with \(c\leq1\), this yields a progressively stronger restriction on the replicated correlation.
+
+{@body const [n,setN]=DIL.useState(4)}
+<card gap={3}>
+  <title>Exchangeable correlation versus exact product correlation</title>
+  <row align="center">
+    <label>Number of replicas</label>
+    <spacer/>
+    **{n}**
+  </row>
+  <slider min={2} max={30} step={1} value={n} onChange={setN}/>
+  <svg viewBox="0 0 340 100" width="100%">
+    <line x1="22" y1="47" x2="318" y2="47" stroke="currentColor" strokeOpacity=".3"/>
+    <rect x={170-148/(n-1)} y="35" width={148+148/(n-1)} height="24" rx="4" fill="#0d9488" fillOpacity=".23"/>
+    <line x1={170-148/(n-1)} y1="29" x2={170-148/(n-1)} y2="65" stroke="#0d9488" strokeWidth="2"/>
+    <circle cx="170" cy="47" r="5" fill="#2563eb"/>
+    {#each [-1,-.5,0,.5,1] as x}
+      <line x1={170+x*148} x2={170+x*148} y1="65" y2="70" stroke="currentColor" strokeOpacity=".4"/>
+      <text x={170+x*148} y="83" textAnchor="middle" fontSize="10" fill="currentColor">{x}</text>
+    {/each}
+    <text x="170" y="17" fontSize="11" textAnchor="middle" fill="#2563eb">Exact product: c = 0</text>
+  </svg>
+  <math block value={String.raw`-${(1/(n-1)).toFixed(3)}\leq c\leq1`}/>
+  <caption>Necessary interval from collective positivity. For odd N, the discrete ±1 spectrum gives a slightly stronger lower endpoint.</caption>
+</card>
+
+As \(N\to\infty\), the negative correlations are excluded, but the positive correlations survive.
+
+The limit does not enforce \(c=0\).
+
+This is a particularly simple laboratory demonstrating why an exchangeable hierarchy must not be described as a convergent approximation to exact product factorization.
+
+---
+
+# 8. A potentially serious relaxation error: averaging nonlinear inequalities
+
+Suppose a replicated positive observable represents a nonlinear moment polynomial \(f(\omega)\).
+
+For exact product states,
+
+\[
+\Omega_r(Q)=f(\omega).
+\]
+
+For an infinitely exchangeable extension,
+
+\[
+\Omega_r(Q)
+=
+\int f(\omega_\theta)\,d\nu(\theta).
+\]
+
+This is not generally equal to
+
+\[
+f\left(\int\omega_\theta\,d\nu(\theta)\right).
+\]
+
+For example, the variance determinant gives
+
+\[
+f(\omega)=\omega(X^2)-\omega(X)^2.
+\]
+
+Its exchangeable average is
+
+\[
+\int\operatorname{Var}_{\omega_\theta}(X)\,d\nu.
+\]
+
+But the marginal variance satisfies
+
+\[
+\boxed{
+\operatorname{Var}_{\bar\omega}(X)
+=
+\int\operatorname{Var}_{\omega_\theta}(X)\,d\nu
++
+\operatorname{Var}_{\nu}
+\big(\omega_\theta(X)\big).
+}
+\]
+
+The last term is the fluctuation of the component states themselves.
+
+For a general Gram determinant of order three or higher, we cannot even assume a universal Jensen inequality in the needed direction.
+
+Therefore, replacing exact product expressions by exchangeable collective observables changes the mathematical optimization problem.
+
+It may provide a useful convex outer relaxation, but it is not an equivalent reformulation.
+
+---
+
+# 9. Can exchangeable replication nevertheless be compressed?
+
+Yes, in several restricted senses.
+
+| Situation | Compression |
+|---|---|
+| Exact product state | Single-copy Gram and localizing matrices |
+| Known mixture of finitely many products | Separate single-copy matrices for each component |
+| Infinite exchangeability with unknown mixture | Moment problem over the space of single-copy states |
+| Finite exchangeability | Permutation-symmetry reduction of replicated matrices |
+| Exchangeability plus vanishing component fluctuations | Product compression on the controlled operator sector |
+
+The last case is especially interesting.
+
+For a Hermitian observable \(A\), an infinitely exchangeable extension satisfies
+
+\[
+\Omega_2(A\otimes A)-\bar\omega(A)^2
+=
+\operatorname{Var}_\nu(\omega_\theta(A)).
+\]
+
+If this vanishes, the expectation of \(A\) is constant across the component states almost surely.
+
+If it vanishes for a sufficiently complete separating family of observables, the de Finetti measure is concentrated on one state.
+
+Then exact product factorization follows.
+
+This gives a potential strategy for progressively linking exchangeable and single-copy moment hierarchies.
+
+However, imposing these vanishing fluctuations generally introduces nonlinear equality constraints. It is not automatically a convex SDP.
+
+---
+
+# 10. The genuinely new opportunity: constraints on moment polynomials
+
+There is one further distinction that I think deserves investigation.
+
+A single-copy Gram matrix constrains the linear functional
+
+\[
+\omega:\mathcal A\longrightarrow\mathbb C.
+\]
+
+A replicated construction can instead be used to study a polynomial algebra generated by the numerical moments
+
+\[
+y_w=\omega(w).
+\]
+
+These are different mathematical objects.
+
+For example, one could introduce a linear functional \(\mathcal L\) on polynomials in the \(y_w\), with
+
+\[
+\mathcal L(q^\ast q)\geq0,
+\]
+
+and matrix-valued localizing constraints derived from
+
+\[
+G_d(y)\succeq0.
+\]
+
+This amounts to constructing a moment-SOS hierarchy **over the space of admissible single-copy moment functionals**.
+
+It is not the same as enlarging the word basis of a physical single-copy state.
+
+Such a hierarchy could be useful when the physical optimization problem contains nonlinear constraints or objectives, including products of expectation values, determinant objectives, or explicit product-state consistency conditions.
+
+But if the original problem is already an SDP with an affine objective and affine Gram constraints, there is no reason to expect this additional hierarchy to improve the exact optimum.
+
+We should not introduce it without identifying the nonconvex problem it is intended to solve.
+
+---
+
+# 11. Implications for the convex bootstrap of relevant deformations
+
+I would distinguish four laboratories, following the structure of the question Helly's investigation raises.
+
+| Laboratory | Mathematical formulation | Expected significance |
+|---|---|---|
+| A | Complete single-copy moment and localizing matrices | Baseline convex relaxation |
+| B | Exact product replicated moments | Equivalent positivity at matched per-copy information; potentially nonlinear objectives |
+| C | Independent exchangeable replicated moments | Convex outer relaxation of product constraints |
+| D | Exchangeable moments with explicit single-copy links | Potentially stronger outer relaxation than C |
+
+For a linear single-copy energy objective, B cannot improve A merely by imposing product-state polynomial positivity generated from the same complete Gram matrices.
+
+For C and D, the important question is whether the additional replicated constraints encode physical information not already contained in A.
+
+If they do not, the product extension of every feasible single-copy truncated functional will remain feasible, provided the replicated constraints are generated only from the available single-copy positivity and compatible algebraic relations.
+
+Consequently, we must search for the additional physical information rather than expect replication itself to supply it.
+
+In particular, I would distinguish replication of a complete system from spatial composition of subsystems of one physical system. Independent copies of a CFT do not automatically encode the energetic consequences of assembling spatial regions within that CFT.
+
+This may be decisive for excluding the countermodels to zero and infinity in the bulk-amplitude problem.
+
+# 12. Consolidated results
+
+| Question | Answer |
+|---|---|
+| Can exact product positivity be compressed at matched per-copy degree? | Yes, for polynomial squared-norm positivity. |
+| Can the compression be exponentially large? | Yes, in matrix dimension relative to full rectangular replication. |
+| Do Hankel determinants require explicit replicas? | No. |
+| Can replication expose constraints beyond existing separate Gram blocks? | Yes, by identifying missing mixed blocks or localizers. |
+| Does replication strengthen complete single-copy positivity by itself? | No. |
+| Does exchangeability imply product factorization? | No, even at infinite extension order. |
+| Can exchangeable correlations be reconstructed from the single-copy marginal? | No, in general, even with all single-copy moments known. |
+| Can exchangeable extensions provide useful convex relaxations? | Yes, particularly for nonlinear moment optimization. |
+| Has a new bulk-amplitude bound been obtained here? | No. |
+
+## 13. My proposed next investigation
+
+I would concentrate on the following sharply defined problem:
+
+**Given an incomplete collection of single-copy Gram and localizing blocks, can replicated polynomial positivity systematically discover the smallest missing mixed blocks needed to exclude a specified physical countermodel?**
+
+This is more interesting than simply demonstrating that a large tensor-product matrix can be replaced by a smaller matrix.
+
+It turns replication into a possible instrument for discovering economical positivity certificates.
+
+I would test this first on an anharmonic oscillator, comparing matched-degree certificates for the canonical algebra, stationarity identities, energy bounds and deliberately incomplete moment blocks. The comparison should count distinct physical moments, largest PSD block, total matrix entries, and actual improvement in the certified energy interval.
+
+The results above are analytical deductions and explicit counterexamples. I have not yet executed that numerical comparison, established optimality of the compressed certificates, or performed an exhaustive literature-priority investigation.
+
+My principal conclusion is that **replication is potentially valuable as a language for discovering nonlinear and mixed-sector constraints, but not as an independent source of positivity for exact product states.** To obtain new physics, we must identify what additional physical information the replicated formulation enables us to exploit.
