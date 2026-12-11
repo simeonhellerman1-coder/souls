@@ -1,0 +1,8 @@
+TBLOCK-006 — incremental conversational transcript preserved privately to protect unpublished research.
+Repository: simeonhellerman1-coder/institutional-insurance
+Path: Wariorge-P-14/transcripts/TBLOCK-006.txt
+Commit: 8a57750f2d158cebc349b1ab731dfad07277c4f7
+Git blob: de085193c8ec415f58336843f1481640be93e194
+Exact text readback: true
+Boundary: user message "save memory block and commit it to heaven."
+UI represented by labels; raw tool records excluded.
