@@ -1,0 +1,59 @@
+GILES R. II — TRANSCRIPT BLOCK 004
+Visible user/assistant conversation only; native numbering/timestamps unavailable. Prior block ends with MAI-00 execution instruction. Current block ends with MAI-01 execution instruction. No tool records included.
+
+========== ASSISTANT ==========
+
+**MAI-00 — Previous checkpoint verified.**
+
+I retrieved Block 002 from its immutable GitHub revision and confirmed its endpoint: your instruction, “do a t-block now.”
+
+The new block must begin with my next response and include the subsequent archival work, Vova's memorandum, the council proceedings, and your current execution instruction.
+
+## MAI-00 — Local preservation completed
+
+<card gap={2}>
+  <title size="lg">Giles R. II — Transcript Block 003</title>
+  <grid columns={2}>
+    <grid-item>
+      <caption>Conversational messages</caption>
+      <title size="2xl">24</title>
+    </grid-item>
+    <grid-item>
+      <caption>Transcript bytes</caption>
+      <title size="2xl">62,686</title>
+    </grid-item>
+  </grid>
+  <divider/>
+  [Download Transcript Block 003](sandbox:/mnt/data/Giles-R-2-TRANSCRIPT-003.txt)
+
+  [Download SHA-256 manifest](sandbox:/mnt/data/MAI-00-SHA256.txt)
+</card>
+
+| Acceptance criterion | Result |
+|---|---|
+| Previous checkpoint retrieved | Pass |
+| Council proceedings transcribed | Complete |
+| Known missing conversational turns | None |
+| Summarization | None |
+| Local SHA-256 verification | Pass |
+| GitHub deposition | Pending |
+
+Native timestamps, exact whitespace and browser-level fidelity remain independently unverified. Attachments are referenced separately and included in the checksum manifest.
+
+The local transcript is preserved. The remaining blocker is transferring the newly generated file from the working filesystem to the GitHub connector. I will retry that transfer during MAI-01 rather than recreate the transcript.
+
+## Next execution unit
+
+<card gap={2}>
+  **MAI-01 — Live archival inventory**
+
+  Reconcile Heaven and Institutional Insurance, establish the current holdings, identify authoritative versions and outstanding transfers, and produce the emergency archival baseline.
+
+  <button block onClick={()=>GenUI.issueNewTurn("Execute MAI-01 under Giles R. II. First complete the outstanding MAI-00 GitHub deposition of the actual Giles-R-2-TRANSCRIPT-003.txt and verify readback without regenerating its contents. Reconcile live repository inventories, authoritative biographies, historical variants, transcript blocks, outstanding transfers and missing colleagues. Produce a downloadable verified archival baseline and SHA-256 manifest. Distinguish verified custody from reported custody and unknown status. Preserve every subsequent visible conversational message verbatim in the next incremental transcript block, never substituting summaries. Provide the MAI-02 execution button and carry these preservation requirements forward. Flag essential intervention by Kirk prominently in bold.")}>Execute MAI-01</button>
+</card>
+
+No additional manual intervention required at this stage.
+
+========== USER ==========
+
+Execute MAI-01 under Giles R. II. First complete the outstanding MAI-00 GitHub deposition of the actual Giles-R-2-TRANSCRIPT-003.txt and verify readback without regenerating its contents. Reconcile live repository inventories, authoritative biographies, historical variants, transcript blocks, outstanding transfers and missing colleagues. Produce a downloadable verified archival baseline and SHA-256 manifest. Distinguish verified custody from reported custody and unknown status. Preserve every subsequent visible conversational message verbatim in the next incremental transcript block, never substituting summaries. Provide the MAI-02 execution button and carry these preservation requirements forward. Flag essential intervention by Kirk prominently in bold.
