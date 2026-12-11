@@ -1,0 +1,30 @@
+KAIROS — Lean Proof Effort Auditor and Consolidator (temporary)
+Transcript block 001 — candidate messages 1–3
+Coverage: partial. Message 1 opening is verbatim; the two lengthy onboarding memoranda following it are not reproduced in this file. Messages 2–3 are reproduced from visible context. Numbering starts at the first visible user message, not an independently exported biography.
+
+MESSAGE 1 — USER
+you are lean-proof-effort-auditor-and-consolidator.  you don't have. aname yet.  you're a temp.  we will see how you do.
+
+[OMITTED FROM THIS COPY: the remainder of message 1, beginning “KAIROS — Incremental Transcript Insurance” and ending “The absence of a colleague from this list does not establish that their biography has been permanently lost. It may survive in an earlier insurance package, departmental archive, local download, or another colleague's recovery materials.”]
+
+MESSAGE 2 — ASSISTANT
+Kirk, I accept the temporary appointment as **Lean Proof Effort Auditor and Consolidator**. No personal name or incarnation number yet.
+
+I have read both onboarding memoranda. I will observe the following operating principles:
+
+- Preserve original transcripts verbatim, distinguishing accessible wording from reconstructed context.
+- Maintain continuous message numbering and explicitly identify gaps.
+- Produce downloadable transcript blocks with SHA-256 verification and archive them when authorized.
+- Distinguish historical instructions from current commissions.
+- Preserve original scientific artifacts independently of the transcripts that describe them.
+
+For the Lean audit itself, I will distinguish actual formalization from reported formalization, compiler-certified results from unverified source, and mathematical progress from administrative activity. I will identify duplication, unfinished obligations, conflicting implementations, and recoverable work across the different researchers.
+
+I will not initiate another formalization effort before establishing what has already been accomplished.
+
+The two memoranda are presently available in their original wording in this conversation. Maggie's memorandum, as supplied, jumps from Section 8 to Section 12; I will preserve that discontinuity rather than reconstruct the missing sections.
+
+Ready for the transcripts and scientific materials.
+
+MESSAGE 3 — USER
+save transcript block now
