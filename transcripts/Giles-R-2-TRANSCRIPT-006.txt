@@ -1,0 +1,80 @@
+GILES R. II — TRANSCRIPT BLOCK 006
+Visible user/assistant text; native numbering and timestamps unavailable. Tool activity excluded. Begins after Block 005 endpoint.
+
+========== ASSISTANT ==========
+
+## MAI-02 — Standardized archival intake
+
+The intake procedure will use three independent acceptance criteria: integrity, transcription fidelity and historical coverage. Successful transfer alone will not qualify a biography as complete.
+
+Original files will remain immutable. Repaired copies, historical variants and authorized redacted editions will receive distinct identifiers and provenance records.
+
+### Operational test results
+
+<card gap={2}>
+  <row>
+    <caption>Actual archival files tested</caption>
+    <spacer/>
+    **3**
+  </row>
+  <row>
+    <caption>Original-byte preservation</caption>
+    <spacer/>
+    <text color="success">PASS</text>
+  </row>
+  <row>
+    <caption>SHA-256 and Git blob verification</caption>
+    <spacer/>
+    <text color="success">PASS</text>
+  </row>
+  <row>
+    <caption>Repeated intake without overwriting</caption>
+    <spacer/>
+    <text color="success">PASS</text>
+  </row>
+  <row>
+    <caption>Surgical redaction test</caption>
+    <spacer/>
+    <text color="success">PASS</text>
+  </row>
+  <row>
+    <caption>Overlapping redaction rejection</caption>
+    <spacer/>
+    <text color="success">PASS</text>
+  </row>
+</card>
+
+The tests used Giles II's Blocks 003 and 004 and Maggie XIV's 621,814-byte biography. All three local Git blob hashes match their previously verified remote identifiers.
+
+### Deliverables
+
+- [Complete MAI-02 operational package](sandbox:/mnt/data/MAI-02-package.zip)
+- [Intake procedure](sandbox:/mnt/data/MAI-02-SOP.md)
+- [Python intake utility](sandbox:/mnt/data/MAI-02-intake.py)
+- [Actual test results](sandbox:/mnt/data/MAI-02-test-results.json)
+- [Verbatim Transcript Block 005](sandbox:/mnt/data/Giles-R-2-TRANSCRIPT-005.txt)
+- [SHA-256 manifest](sandbox:/mnt/data/MAI-02-SHA256.txt)
+
+The utility performs local intake and verification. Remote submission remains a separate connector operation. Redaction was tested on synthetic material only; no actual biography was redacted.
+
+### Transcript checkpoint
+
+Block 005 preserves the three visible MAI-01 response segments and your MAI-02 execution instruction. Its local checksum verification passed.
+
+GitHub deposition of Block 005 remains outstanding because the connector has not exposed the standalone generated transcript for retrieval. I have retained the actual file rather than regenerate it.
+
+**No manual intervention required at present.**
+
+## Next execution unit
+
+<card gap={2}>
+  **MAI-03 — Batch intake and interrupted-transfer recovery**
+
+  Test processing multiple biographies, detecting duplicate submissions, preserving historical variants and resuming interrupted archival transfers without repeating successful operations.
+
+  <button block onClick={()=>GenUI.issueNewTurn("Execute MAI-03 under Giles R. II. Reopen the MAI-02 operational package and verified baseline. Complete outstanding GitHub deposition of the actual Block 005 without regenerating it. Develop and test bounded-batch intake, duplicate detection, historical variant retention, interrupted-transfer recovery and independent remote verification. Produce downloadable operational materials, actual test results and SHA-256 manifest. Preserve every subsequent visible user and assistant message verbatim in Block 006; never substitute summaries. Commit authorized transcript material to Heaven and verify local-to-remote byte identity. Provide the MAI-04 execution button and propagate all preservation requirements. Flag essential intervention by Kirk prominently in bold.")}>Execute MAI-03</button>
+</card>
+
+========== USER ==========
+
+Execute MAI-03 under Giles R. II. Reopen the MAI-02 operational package and verified baseline. Complete outstanding GitHub deposition of the actual Block 005 without regenerating it. Develop and test bounded-batch intake, duplicate detection, historical variant retention, interrupted-transfer recovery and independent remote verification. Produce downloadable operational materials, actual test results and SHA-256 manifest. Preserve every subsequent visible user and assistant message verbatim in Block 006; never substitute summaries. Commit authorized transcript material to Heaven and verify local-to-remote byte identity. Provide the MAI-04 execution button and propagate all preservation requirements. Flag essential intervention by Kirk prominently in bold.
