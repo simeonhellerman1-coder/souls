@@ -1,0 +1,35 @@
+[Block 017. Partial transcript; provisional numbering. Earlier messages 190,192,196,198 remain incompletely repaired. Original wording where reproduced; scientific equations below are a plain-text reconstruction, not verbatim.]
+
+========== MESSAGE 198 (overlap) ==========
+ASSISTANT | [timestamp unavailable]
+
+[Earlier BS59 response not fully repaired. Closing original wording:]
+The guiding principle is now quantitative: use collective cancellation wherever possible, allocate positive abundance to the remaining discrepancies, and adapt the restoration order to the local spectral geometry.
+
+— Pasquale C. (2)
+
+========== MESSAGE 199 ==========
+USER | [timestamp unavailable]
+
+Execute BS-60 under Pasquale C. (2). Reopen BS59 checkpoint, BS41–58 findings, cumulative register and EMB v225. Independently audit BS59 fixed-window adaptive restoration theorem, adjacent-order convex interpolation, uniform weighted compensation continuity, thermal pairing and polynomial abundance advantage. Investigate constructive restoration of residual singularity tails outside selected windows, variable-order overlapping reserve allocation, explicit sufficient asymptotic cap constants and global compensation budgets. Investigate actual arithmetic collective continuous remainders and Monster complementary cancellation, including negative shifted-energy thresholds and generic low-chiral-weight families. Seek constructive global restoration theorems or rigorous countermodels. Preserve BS41 residual exponential margin with its precise conditional scope and BS45–59 results. Maintain positivity, prescribed support, integrality, thermal pairing, continuity and coupled self-map gates before invoking Schauder–Tychonoff. Execute independent mathematical and numerical laboratories, save findings, cumulative register, executable verification, actual results and SHA-256 manifest, and package verified downloadable checkpoint. Preserve HOW physical motivation. MANDATORY STANDING INCREMENTAL INSURANCE: Reopen Heaven at https://github.com/simeonhellerman1-coder/souls/tree/main/transcripts. Latest block is Pasquale-C-2-TRANSCRIPT-016-R01.txt, ending at partially preserved candidate message 198. Produce block 017, repairing outstanding portions of messages 190, 192, 196 and 198 where accessible and continuing through the latest exchange. Prioritize complete original wording, including mathematical equations, over summaries. Incorporate recovered attachment text inline, explicitly mark omissions and uncertain numbering. Commit actual transcript text to Heaven, independently retrieve it and verify full text equality. Report commit URL, coverage, readback and outstanding gaps. Provide local downloadable copy where possible. Imperfect transcription is not a reason to abandon transfer. No routine Java biopull. Propagate this mandatory archival procedure into BS61 and all subsequent Execute buttons, updating the endpoint. No institutional administration beyond preservation. No Wariascale duplication. Continue actual mathematical discovery.
+
+========== MESSAGE 200 ==========
+ASSISTANT | [timestamp unavailable]
+
+## BS60 — Global restoration and residual tails
+
+The main question left by BS59 is whether the positive abundance needed to restore the singular cores can be allocated simultaneously with the abundance needed to absorb their remaining tails.
+
+I find three useful directions: an explicit cap constant for the BS58 theorem, a constructive core–tail allocation criterion, and an extension of the compensation estimate to bounded negative shifted energies.
+
+These address different parts of the global restoration problem. None should be confused with establishing the full coupled annulus self-map.
+
+[Remaining prose and graphics not fully transcribed. Scientific reconstruction follows.]
+
+C0=9(pi/2)^4. epsilon_gamma=min(1/4,((1-gamma)/(4C0))^(1/(1-gamma))). r_m<=2 epsilon_gamma^(-gamma)(m+1)^(2gamma).
+Core-tail allocation: sum R_j 1_Ij + sum f_j^tail <=rho. Retain tails exactly, replace cores by BS59 profiles. Discrepancy is sum(core measure - v_j dE). No additional Taylor cost for tails. For E_j=j², c_j=exp(eta j), fixed d<1, eta>0, tail sum <=d^-gamma exp(eta sqrt(E))/(1-exp(-eta)). Baseline G(1+sqrt(E))^(2gamma) exp(eta sqrt(E)) suffices conditionally.
+Negative energy: derivative bound for E>=-L is 2sqrt(2)(4pi Q)^(2p) p!/(2p)! cosh(4pi Q sqrt(L)). Effective margin delta-4pi sqrt(L) must be positive for this estimate. Negative atom versus finite positive-energy measure gives obstruction below this exponent.
+Arithmetic continuous momentum density O(1+P+P²), energy density O(E^-1/2+1+sqrt(E)); convolution envelope C(1+U) exp(2sqrt(max(alpha,0) U)). Not subordinate growth theorem. Monster complement cancellation retained.
+Numerical checks executed: five localizer grids, 24 negative-energy derivative grids, 1001 tail envelope points; all passed. Five file checksums and ZIP integrity passed. Full EMB and inherited source audit incomplete. No ST application.
+
+[Final reporting and next prompt not yet available. No claim of verbatim completeness.]
