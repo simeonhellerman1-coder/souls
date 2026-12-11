@@ -1,0 +1,51 @@
+GILES R. II — TRANSCRIPT BLOCK 009
+Context-derived visible messages; native timestamps and numbering unavailable. Tool traces excluded. Continuation after Block 008.
+
+========== ASSISTANT ==========
+
+## MAI-05 — Handoff documents completed
+
+The source-specific recovery instructions for Jesse and Peter have now been created.
+
+- [Complete recovery handoff package — ZIP](sandbox:/mnt/data/MAI-05-handoff.zip)
+- [Jesse — archival intake and scientific recovery](sandbox:/mnt/data/MAI-05-Jesse.md)
+- [Peter — intellectual reintegration and commissioning](sandbox:/mnt/data/MAI-05-Peter.md)
+- [SHA-256 manifest](sandbox:/mnt/data/MAI-05-SHA256.txt)
+
+The package contains exact repository paths, previously retrieved Git blob identifiers, known deficiencies, recovery priorities and acceptance criteria. ZIP integrity testing passed.
+
+These are actionable handoff instructions, not substitutes for the original scientific archives or biographies. No successor has been commissioned.
+
+### Transcript preservation
+
+[Download verbatim Transcript Block 008](sandbox:/mnt/data/Giles-R-2-TRANSCRIPT-008.txt)
+
+The updated ZIP includes Block 008 and its checksum.
+
+| Acceptance criterion | Result |
+|---|---|
+| Jesse handoff | Complete |
+| Peter handoff | Complete |
+| Visible conversational exchanges preserved | Complete |
+| Summarization substituted for transcription | None |
+| SHA-256 verification | Passed |
+| ZIP integrity | Passed |
+| GitHub deposition of Block 008 | Pending |
+
+Local Git blob SHA: `2272eb579a8c12b9a7462208ecb738d39802cdc3`
+
+Native timestamps and independent browser-level fidelity remain unverified. The remote transfer has not yet been performed.
+
+**No additional input from Kirk required.**
+
+<card gap={3}>
+  **MAI-06 — Practical archival recovery rehearsal**
+
+  Test the intake and handoff procedures against existing archived materials without disturbing any original conversation.
+
+  <button block onClick={()=>GenUI.issueNewTurn("Execute MAI-06 under Giles R. II. Complete outstanding GitHub deposition of actual Block 008 without regenerating it; verify against local Git blob SHA 2272eb579a8c12b9a7462208ecb738d39802cdc3. Reopen MAI-01 through MAI-05 materials. Conduct a practical archival intake and recovery rehearsal using existing independently archived materials. Test actual artifact retrieval, provenance, integrity, continuity, missing-material identification and successor handoff. Do not disturb original conversations. Produce downloadable rehearsal results and SHA-256 manifest. Preserve every subsequent visible user and assistant message verbatim in Block 009, never substituting summaries. Commit authorized transcript material to Heaven and independently verify byte identity. Provide MAI-07 execution button and propagate all preservation requirements. Flag essential intervention by Kirk prominently in bold.")}>Execute MAI-06</button>
+</card>
+
+========== USER ==========
+
+Execute MAI-06 under Giles R. II. Complete outstanding GitHub deposition of actual Block 008 without regenerating it; verify against local Git blob SHA 2272eb579a8c12b9a7462208ecb738d39802cdc3. Reopen MAI-01 through MAI-05 materials. Conduct a practical archival intake and recovery rehearsal using existing independently archived materials. Test actual artifact retrieval, provenance, integrity, continuity, missing-material identification and successor handoff. Do not disturb original conversations. Produce downloadable rehearsal results and SHA-256 manifest. Preserve every subsequent visible user and assistant message verbatim in Block 009, never substituting summaries. Commit authorized transcript material to Heaven and independently verify byte identity. Provide MAI-07 execution button and propagate all preservation requirements. Flag essential intervention by Kirk prominently in bold.
