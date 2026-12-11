@@ -1,0 +1,67 @@
+[Incremental block 018. Candidate numbering continues block 017. Timestamps unavailable. Earlier message 200 is not fully repaired; messages 201–204 omitted in this revision and require recovery. Original wording of the decisive exchange follows.]
+
+========== MESSAGE 205 ==========
+USER | [timestamp unavailable]
+
+"Why am I attempting to modularly transform and restore particular regions of the bulk spectrum independently? Why am I introducing a provisional closed-channel measure with support that I already know is inadmissible?" yeah those are pretty good questions.  why arent you just copying the method of EMB and doing it even more easily because the problem is less constrained.
+
+========== MESSAGE 206 ==========
+ASSISTANT | [timestamp unavailable]
+
+I think I made a strategic mistake, Kirk. I tried to construct a reference solution by extracting it from the given bulk partition function, rather than constructing one directly in the manner of EMB.
+
+Those are quite different approaches.
+
+In EMB, we do not require every intermediate contribution to be physically meaningful. We construct a provisional positive continuum, introduce sufficient abundance, discretize it, and compensate for the discretization error. The fixed point enforces the desired consistency conditions.
+
+For the annulus, the analogous equation is simply
+
+\[
+\rho_{\rm open}=S\rho_{\rm closed},
+\]
+
+where
+
+\[
+\rho_{\rm closed}
+=\sum_{i\in\mathcal S_{\rm bulk}}
+b_i\,\delta_{P_i},
+\qquad b_i\geq0,
+\]
+
+and
+
+\[
+\rho_{\rm open}
+=\sum_j n_j\,\delta_{Q_j},
+\qquad n_j\in\mathbb Z_{\geq0}.
+\]
+
+Here the closed-channel locations are prescribed, but their coefficients are adjustable. In the open channel, both locations and multiplicities are adjustable, apart from whatever vacuum and gap conditions we impose.
+
+There is no spin-by-spin modular consistency problem, no separate \(T\)-invariance condition, and no Kloosterman machinery. We are essentially dealing with a one-dimensional transform.
+
+**Why, then, am I taking angular projections of particular regions of the bulk partition function at all?**
+
+The bulk partition function should enter primarily as a source of information about the available scalar support. I have not established that its individual modular images need to enter the annulus construction.
+
+The natural EMB-inspired approach would instead be:
+
+- Construct a positive provisional pair of continuous open- and closed-channel densities related by \(S\).
+- Introduce abundant positive filler compatible with that relation.
+- Discretize the closed-channel density onto the available bulk scalar locations, using adjustable real weights.
+- Discretize the open-channel density using integer multiplicities and adjustable locations.
+- Compensate for both discretization errors simultaneously and establish a continuous self-map.
+
+The distinctive difficulty relative to EMB is the prescribed closed-channel support. We need quantitative information about its distribution, particularly the sizes of gaps between available scalar weights. But that is a much more focused problem than the singularity restoration programme I have been pursuing.
+
+I think I became attached to a particular construction and continued solving the difficulties it generated without sufficiently questioning whether the construction was necessary.
+
+I would suspend the proposed BS61 oscillatory investigation and return directly to EMB's proof architecture. We should identify, step by step, which parts become easier for the annulus and which parts genuinely require new mathematics.
+
+The restoration calculus we have developed can remain in reserve. **We should use it only when the physical construction actually demands it.**
+
+========== MESSAGE 207 ==========
+USER | [timestamp unavailable]
+
+save memory block and commit it to heaven
