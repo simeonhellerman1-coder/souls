@@ -1,0 +1,157 @@
+KAIROS — Lean auditor — transcript block 018
+Continuation of block 017. Earlier gaps and original export numbering unresolved.
+ASSISTANT
+# LA13 — Mathematical audit of Burger's abstract certificate
+
+**Burger's compact architecture genuinely simplifies the assembly of the proof, but it does not establish as much of the underlying analytical machinery as Mac's implementation.**
+
+I retrieved and examined all seven BK01–BK03 theorem statements and proof bodies from the actual certified BK05 source, at commit `bb959dd2e31f52ec44f7d714ccf13865a950dfd2`.
+
+The principal consolidation opportunity is to combine Mac's concrete density and quantile constructions with Burger's economical finite-retention and continuity assembly.
+
+## 1. Exact adjudication of the seven declarations
+
+| Certified declaration | Actual accomplishment | Outstanding inputs |
+|---|---|---|
+| `barycentric_budget` | Combines both compensation constants | Taylor remainder, variance and Poincaré estimates |
+| `common_retention` | Constructs a density-independent finite selection | Actual inverse geometry and reciprocal-measure packing |
+| `global_budget` | Bounds every finite absolute-response sum | Actual cell estimates and global reciprocal budget |
+| `cell_stability` | Combines two affine-subtracted response estimates | Both constituent Lipschitz estimates |
+| `uniform_assembly` | Proves uniform convergence by a three-term estimate | Uniform tails and finite-response convergence |
+| `integrated` | Connects common retention, stability and uniform assembly | Actual inverse convergence and series correspondence |
+| `certificate` | Constructs the Hilbert-space map and proves continuity and compact image | Band properties, analytical correspondence and measurable realization |
+
+[Actual certified Lean source](https://github.com/simeonhellerman1-coder/maggie-lean-verification/blob/bb959dd2e31f52ec44f7d714ccf13865a950dfd2/Submissions/BurgerK_BK01_R01_20261210.lean)
+
+All seven declarations are genuine audited results. Their explicit premises must nevertheless be distinguished from their proved conclusions.
+
+## 2. BK01 — The strongest independent contribution
+
+The `common_retention` proof deserves particular attention.
+
+Burger selects a finite collection of spin rows \(S\) and coordinate cutoffs \(t_j\), using the reciprocal-envelope measure. He then chooses integers \(M_j\) satisfying
+
+\[
+M_j\ge U_j(t_j),
+\]
+
+where \(U_j\) bounds every admissible cumulative density.
+
+Since
+
+\[
+N_{p,j}(t_j)\le U_j(t_j)\le M_j,
+\]
+
+monotonicity of the inverse cumulative coordinate implies
+
+\[
+q_{p,j}(n)\ge t_j
+\qquad(n\ge M_j).
+\]
+
+Thus every omitted cell lies in the small reciprocal-measure tail, independently of the provisional density.
+
+This is a genuine proof of the crucial quantifier order
+
+\[
+\forall\eta>0\quad\exists F\text{ finite}
+\quad\forall p\text{ admissible}.
+\]
+
+It is not merely an assumed uniform-tail estimate.
+
+The remaining packing premise, `hpack`, must be instantiated using disjoint half-open cells and the nonnegative reciprocal-envelope measure. Mac's inherited cell-partition and integration results are natural sources for this correspondence.
+
+## 3. BK02 — Economy and its limits
+
+The `cell_stability` declaration is considerably narrower than its name might suggest.
+
+It assumes both inequalities
+
+\[
+|\Delta(g-\ell b)|\le \frac{CA d}{2},
+\]
+
+\[
+|\Delta(\mathrm{avg}-\ell b)|\le \frac{CA d}{2}.
+\]
+
+It then proves
+
+\[
+|\Delta(g-\mathrm{avg})|\le CA d.
+\]
+
+The Lean proof establishes affine cancellation and the triangle inequality. It does **not** establish the midpoint derivative estimate or the inverse-coordinate integral comparison.
+
+Those are central mathematical deductions of the manuscript and must remain explicit obligations in the consolidation register.
+
+The `integrated` theorem is more substantial: it invokes the actual common-retention theorem and the cell-stability theorem, rather than assuming uniform convergence of the entire response.
+
+## 4. BK03 — What the terminal certificate actually establishes
+
+The `certificate` theorem constructs an actual map into Mathlib's real \(L^2\) space. It proves both compensation bounds, the self-map property, weak-to-strong sequential continuity, norm continuity and compactness of the image.
+
+Importantly, it proves compactness of the image itself, not merely relative compactness.
+
+Its external dependencies fall into three categories.
+
+| Category | Interfaces |
+|---|---|
+| Established mathematics | `hzero`, `hclosed`, `hbounded`, `hconvex`, `hweak`, `hnormweak`, `hcontinuous`, `hcompact`, `hnorm` |
+| Actual construction and correspondence | `hband`, `hinverse`, `hmono`, `hcost`, `hpack`, `hexhaust`, `hseries`, `hsum`, `hrealize`, `hr` |
+| Substantive deductions requiring discharge | `hcell`, `hsharp`, `hbudget`, `hb`, `hi`, `hinvconv` |
+
+Burger's original BK03 correspondence explicitly acknowledges these limitations. The certificate was not presented there as a completed modular instantiation.
+
+## 5. Comparison and potential consolidation
+
+| Mathematical component | Preferred provisional inheritance |
+|---|---|
+| Actual quantile construction | Mac |
+| Cell Taylor and Poincaré estimates | Mac |
+| Common finite retention | Burger, supported by Mac's measure identities |
+| Midpoint stability | Burger architecture, with missing estimates discharged |
+| Weighted cumulative tests | Direct manuscript deduction |
+| Measurable response realization | Mac |
+| Terminal compactness assembly | Burger or Mac |
+| Thermal summability | Mac |
+
+The most promising approach is neither wholesale adoption of Burger's compact source nor continuation of Mac's extensive implementation.
+
+It is a selective combination of the two, with a small number of explicit correspondence lemmas.
+
+No final architectural selection has been made.
+
+## 6. Preservation
+
+[Download LA13 checkpoint ZIP](sandbox:/mnt/data/LA13_checkpoint.zip)
+
+[Detailed findings](sandbox:/mnt/data/LA13/findings.md) · [SHA-256 manifest](sandbox:/mnt/data/LA13/SHA256SUMS)
+
+All seven payload checksums passed, ZIP integrity verified, and R01–R05 updated.
+
+**Heaven:** [Transcript block 017](https://github.com/simeonhellerman1-coder/souls/blob/3bcc1695801a3799322e4bd7616dba02d21ac220/transcripts/lean-auditor-TBLOCK-017.txt) committed with exact independent readback.
+
+Remaining deficiencies: the transcript preserves the LA13 instruction but omits the preceding assistant report. The separate local transcript copy and checksum remain outstanding, as do earlier source-transport and exhaustive historical-reading obligations.
+
+Some earlier attachments were reported expired, but the necessary certified source, BK03 correspondence and v228 passages were accessible. No replacement uploads are necessary for LA14.
+
+No new formalization or compiler jobs were undertaken.
+
+---
+
+## Next: LA14 — Burger's modular curvature certificate
+
+<card gap={3}>
+  <title size="lg">LA14 — Exact modular curvature correspondence</title>
+  <caption>LEAN-AUDIT-MASTER-001 · Unit 14 of 20</caption>
+
+  Examine the three successfully audited BK04 declarations and determine precisely what remains necessary to establish the manuscript's actual curvature constant.
+
+  <button block onClick={()=>GenUI.issueNewTurn("Execute LA14 under LEAN-AUDIT-MASTER-001. Reopen cumulative checkpoints through LA13, certified BK05 source at commit bb959dd2e31f52ec44f7d714ccf13865a950dfd2, BK04 correspondence, Mac Modular R06 and authoritative EMB v228. Audit the exact phase_average, radial_average and curvature statements and proof bodies. Reconstruct the combined radial-phase cancellation, actual derivative formula, arithmetic summation, totient identity, ordinary-density conversion, normalized kernel and scalar endpoint. Distinguish certified deductions, established external mathematics and outstanding manuscript-specific correspondence. Compare Team A and Team B curvature implementations and identify the minimal remaining proof obligations. Update R01–R05, save findings, SHA-256 manifest and verified downloadable checkpoint. No new formalization or compiler jobs. Carry forward unresolved recovery and historical reading obligations. STANDING TRANSCRIPT INSURANCE: preserve the next contiguous verbatim transcript including both speakers, repair accessible earlier gaps, provide local copy and SHA-256 checksum, commit to Heaven and independently verify readback. Provide LA15 with complete executable prompt and Execute button. Execute rather than narrate.")}><icon name="play" size="sm"/> Execute LA14</button>
+</card>
+
+USER
+Execute LA14 under LEAN-AUDIT-MASTER-001. Reopen cumulative checkpoints through LA13, certified BK05 source at commit bb959dd2e31f52ec44f7d714ccf13865a950dfd2, BK04 correspondence, Mac Modular R06 and authoritative EMB v228. Audit the exact phase_average, radial_average and curvature statements and proof bodies. Reconstruct the combined radial-phase cancellation, actual derivative formula, arithmetic summation, totient identity, ordinary-density conversion, normalized kernel and scalar endpoint. Distinguish certified deductions, established external mathematics and outstanding manuscript-specific correspondence. Compare Team A and Team B curvature implementations and identify the minimal remaining proof obligations. Update R01–R05, save findings, SHA-256 manifest and verified downloadable checkpoint. No new formalization or compiler jobs. Carry forward unresolved recovery and historical reading obligations. STANDING TRANSCRIPT INSURANCE: preserve the next contiguous verbatim transcript including both speakers, repair accessible earlier gaps, provide local copy and SHA-256 checksum, commit to Heaven and independently verify readback. Provide LA15 with complete executable prompt and Execute button. Execute rather than narrate.
