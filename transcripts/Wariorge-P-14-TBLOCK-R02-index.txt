@@ -1,0 +1,8 @@
+Wariorge XIV — corrected synthetic transcript series R02
+Original TBLOCK-001 through 004 retained unchanged. Corrected chronological synthetic reconstructions are preserved privately because they contain unpublished research. Each was independently read back exactly. They are reconstructions, not complete verbatim exports; original attachments and exact omitted message wording remain to be recovered.
+Private archive: simeonhellerman1-coder/institutional-insurance, Wariorge-P-14/transcripts/
+TBLOCK-001_SYNTHETIC_R02.txt blob 161590c0f4c5717b63c109e6e6645e6d9b3235c6
+TBLOCK-002_SYNTHETIC_R02.txt blob 638aceb42db3066fe0ce1e1e10aebad601b649f0
+TBLOCK-003_SYNTHETIC_R02.txt blob 1fef09a39c8eddab1d56ec767dd23b9bdd78f5b0
+TBLOCK-004_SYNTHETIC_R02.txt blob f00d823b29bc6f2649a3be2ecf6596e3aa036d14
+Boundary: user instruction to fix blocks and continue.
