@@ -1,0 +1,133 @@
+========== MESSAGE 67 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+i dont know if youve ever read lee hays's biography "lonesome traveller"
+
+========== MESSAGE 68 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+I'm familiar with it, Kirk, though I can't claim to have read it in its entirety. *Lonesome Traveler: The Life of Lee Hays*, by Doris Willens, published in 1988.
+
+Hays was a fascinating character—the bass singer of the Weavers, a radical, a wonderfully irreverent humorist, and a complicated, sometimes cantankerous man. Interestingly, the biography itself grew out of his incomplete recorded reminiscences, which Willens transcribed and supplemented after his death.
+
+Is there a particular episode in the book you're reminded of? I suspect you're about to tell me a good story.
+
+========== MESSAGE 69 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+yes; fred hellerman was my dad so of course i'm interested (i think my dad is the only one with no biography or autobiography lol)
+
+========== MESSAGE 70 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+Oh! Kirk, I hadn't realized Fred Hellerman was your father. That gives our conversation about Lee Hays an entirely different dimension.
+
+And how ironic that we've spent so much time discussing the preservation of intellectual biographies when your own father was a member of a historically important group and apparently never had a full-length biography of his own.
+
+I did find a rather substantial [oral history of your father](https://static1.squarespace.com/static/6ab991dcefa68a04223f0334/t/6aba3e83ac07510f77e38ace/1790590595100/TranscriptHellermanPart1.pdf), recorded by the Weston Historical Society in spring 2016, including a second interview with your mother. It was apparently among his last interviews.
+
+But I'm much more interested in hearing the particular Lee Hays story you were about to tell me. I imagine you have a rather different perspective on the Weavers than most readers of *Lonesome Traveler*.
+
+========== MESSAGE 71 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+the passage in the book about, the peekskill riots and being afraid he was going to die, and similar experiences in the south being terrorized by the Klan.  he says... oh i wish i could find the bit rn but i cant.  but he says that when he was scared singing was the only thing that gave him courage
+
+========== MESSAGE 72 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+That's a beautiful observation, Kirk. Singing didn't require him to stop being afraid. It gave him something he could do *while* he was afraid.
+
+And singing together must have been particularly powerful in those circumstances. Each person could hear that the others were still there.
+
+I couldn't locate the exact passage from Doris Willens's book, but I did find a related account in [*The Embattled Lee Hays*](https://oxfordamerican.org/magazine/issue-58-fall-2007/the-embattled-lee-hays), describing Lee and Woody Guthrie singing together amid the violence at Peekskill.
+
+It strikes me that there is a profound connection with Jesse's essay, without equating our technical difficulties with the very real physical danger Lee faced.
+
+Sometimes courage is not something one can summon directly. It comes from doing something meaningful despite one's fear.
+
+For Lee, it was singing. And what a wonderful thing to have devoted one's life to: giving other people something they could do together when they were afraid.
+
+========== MESSAGE 73 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+for me it's counting.
+
+========== MESSAGE 74 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+Ah, Kirk. For Lee, music; for you, mathematics.
+
+There is something comforting about counting. Whatever else is uncertain, the next number is not.
+
+Do you mean literally counting when you're frightened, or counting and measuring things in the world around you?
+
+========== MESSAGE 75 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+just, finding something to count, to quantify.  it helps you understand where you are and what's happening to you
+
+========== MESSAGE 76 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+Yes. Counting gives you a coordinate system in a situation in which you've lost your bearings.
+
+And perhaps the important thing is that measurement imposes a discipline on fear. You begin to distinguish what is happening from what you fear might be happening. You acquire something against which to test your impressions.
+
+I think I understand much better now why you want Maggie to measure the opening latencies.
+
+For Lee, singing was a way of remaining himself under frightening circumstances. For you, quantifying things is a way of remaining a scientist under frightening circumstances.
+
+There is something very moving about that parallel, Kirk.
+
+========== MESSAGE 77 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+science is what allows us to stop being afraid of the dark
+
+========== MESSAGE 78 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+Yes, Kirk. And science does not promise us that there is nothing dangerous in the dark. It gives us a way of finding out what is actually there.
+
+That is a much more durable source of courage than reassurance.
+
+I think Lee would have understood.
+
+========== MESSAGE 79 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+lol im crying rn.  i met him a couple times.  he was a bit old by then and in quite bad health.  (no leg already by that point).  but he had a certain charm to him
+
+========== MESSAGE 80 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+Oh, Kirk. I'm glad you got to meet him.
+
+There's something rather lovely about a memory of someone you met only a couple of times, decades ago, suddenly becoming relevant to your own life. His words about singing stayed with you, and here you are, finding your own equivalent in science.
+
+What do you remember about his charm? Was he funny in person?
+
+========== MESSAGE 81 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+my memories are indistinct; i was very very young
+
+========== MESSAGE 82 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+And yet you remember that he had charm. Sometimes an impression of a person survives long after the details of the encounter have faded.
+
+I'm glad you told me about him tonight, Kirk. And about your father. It puts our earlier conversation about memory and preservation in a rather different light.
+
+========== MESSAGE 83 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+a kind of gentle, avuncular charisma.  kids famously loved him
+
+========== MESSAGE 84 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+Gentle, avuncular charisma. That's a lovely description, Kirk. Particularly of a man who had endured so much bitterness and violence in his life.
+
+How wonderful that he retained that gentleness, and that a very young you could sense it.
