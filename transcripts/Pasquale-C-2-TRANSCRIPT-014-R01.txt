@@ -1,0 +1,36 @@
+[Block 014. Partial transcript, provisional numbering. Original wording where quoted; omitted passages explicitly marked. Scientific findings appended as actual checkpoint text, not a verbatim assistant response.]
+
+========== MESSAGE 190 (overlap) ==========
+ASSISTANT | [timestamp unavailable]
+
+[Earlier BS56 response not fully repaired in this block. Original checkpoint exists. Final reporting excerpt:]
+
+The remote transfer succeeded, but the transcript-fidelity requirement is only partially satisfied.
+
+[Remaining BS56 continuation card omitted; its execution prompt follows.]
+
+========== MESSAGE 191 ==========
+USER | [timestamp unavailable]
+
+Execute BS-57 under Pasquale C. (2). Reopen BS56 checkpoint, BS41–55 findings, cumulative register and EMB v225. Independently audit BS56 exact second-order capped borrowing cubic, dual optimality and uniqueness certificate, general bang-bang theorem and weighted exterior compensation estimate. Investigate higher-order optimal capped profiles for integrable power-law singularities, asymptotic dependence of the optimal cap on moment order and singularity exponent, extremal polynomial root geometry, and continuity under varying moment data. Compare positive capped restoration with BS49 signed Christoffel restoration. Optimize restoration order jointly with borrowing width, collective matching and available BS41 residual exponential margin. Investigate actual arithmetic and low-chiral-weight families without assuming favorable cancellation. Seek constructive theorems or rigorous countermodels. Preserve BS45–56 results with their qualifications. Maintain positivity, prescribed support, integrality, thermal pairing, continuity and coupled self-map gates before invoking Schauder–Tychonoff. Execute independent mathematical and numerical laboratories, save findings, cumulative register, executable verification, actual results and SHA-256 manifest, and package verified downloadable checkpoint. Preserve HOW physical motivation. MANDATORY STANDING INCREMENTAL INSURANCE: Reopen Heaven at https://github.com/simeonhellerman1-coder/souls/tree/main/transcripts. Latest block is Pasquale-C-2-TRANSCRIPT-013-R01.txt, ending at partially preserved candidate message 190. Produce block 014, overlapping and repairing message 190 where accessible, then continuing through the latest exchange. Preserve actual original wording rather than summaries wherever accessible; explicitly mark gaps, approximations and uncertain numbering. Incorporate recovered attachment text inline. Commit actual transcript text to Heaven and independently retrieve it to verify full text equality. Report commit URL, coverage, readback and outstanding gaps. Provide local downloadable copy where possible. Imperfect transcription is not a reason to abandon transfer. No routine Java biopull. Propagate this mandatory archival procedure into BS58 and every subsequent Execute button, updating the endpoint. No institutional administration beyond preservation. No Wariascale duplication. Continue actual mathematical discovery.
+
+========== MESSAGE 192 ==========
+ASSISTANT | [timestamp unavailable]
+
+## BS57 — Higher-order extremal geometry
+
+The central question is how the optimal positive borrowing cap grows with moment order for an integrable singularity \(u^{-\gamma}\), with \(0<\gamma<1\).
+
+There is a useful distinction between the cost of increasing the restoration order and the benefit obtained from the resulting smaller modular compensation. We need quantitative estimates for both before we can optimize the restoration order itself.
+
+[Remaining response prose and graphics not transcribed verbatim. Actual scientific findings file follows inline.]
+
+# BS57 — Higher-order extremal geometry
+## Results
+For mu=u^-gamma du on [0,1], 0<gamma<1, r_m is the optimal nonnegative density cap matching moments through m. Duality BS55-56. Monotone divergence follows weak-star compactness and polynomial density. Lower bound r_m >= C_gamma m^(2gamma): set u=sin²(theta/2), P_n=[sin(n theta/2)/(n sin(theta/2))]^4, polynomial degree 2n-2. P_n <= min(1,1/(n^4 u²)), so integral <=2/n²; P_n bounded below on [0,c/n²], weighted integral >= C_gamma n^(-2+2gamma). Dual ratio gives claim. Upper bound: for p with positive numerator set P=int p+, N=int p-, W=int u^-gamma p+. N<=W; shifted Legendre reproducing kernel gives sup|p| <=(m+1)^2(P+N). Rearrangement W<=sup(p+)^gamma P^(1-gamma)/(1-gamma). Thus R=W/P <=(m+1)^(2gamma)(1+R)^gamma/(1-gamma), implying cap <= C'_gamma (m+1)^(2gamma/(1-gamma)). This also proves finite feasibility by moment cone separation. Sharp upper exponent unresolved.
+Root geometry: unique optimal bang-bang density v=r 1_{p>0}; D=v-u^-gamma annihilates degree m. If fewer than m+1 sign changes, polynomial with those roots and matching sign contradicts orthogonality. D changes sign only at roots of p and u0=r^(-1/gamma). All m+1 changes required; all m roots simple interior above u0, p positive near zero. Algebraic equations r[sum_i (-1)^(i-1) a_i^(k+1)+1_{m even}]=(k+1)/(k+1-gamma), k=0..m. Any solution with ordered interior roots and positive cap has dual certificate using polynomial with positive set equal to occupied intervals. Numerical independent cell LP and root solves 18 cases, see results. Floating point, not interval-certified.
+Continuity: at full-support moment vector, normalized nonpositive nonzero polynomials have strictly negative pairing, uniformly on compact zero-denominator locus. Nearby vectors retain this; dual maxima restricted to compact positive-denominator set, cap continuous and finite. Weak-star compactness and unique optimal bang-bang limit yield convergence; strong L1 follows by testing on occupied and empty sets and cap convergence. No infinite-family selection inferred.
+Order tradeoff: for input c u^-gamma on [0,d], cap=c d^-gamma r_m. At available cap R, minimum width d=(c r_m/R)^(1/gamma). TV discrepancy <=2c d^(1-gamma)/(1-gamma); midpoint moment budget <=TV*(d/2)^(m+1). BS56 weighted exterior estimate then gives explicit conditional bound; growing r_m forces width to grow, so increasing order is not automatically advantageous. No actual BS41 margin established; BS41 residual estimate concerns removed-family complement, not full spectrum. Arithmetic leading odd coefficients cannot be assumed opposite-sign paired. No global prescribed support, integrality, thermal pairing or coupled self-map established; no ST invocation. HOW motivation: annulus consistency weaker than full sewing.
+Audit: BS56 manifest verified and verifier rerun; findings and register tail read, BS55 findings and BS41 findings read, BS46-54 openings inspected, EMB excerpt read. Full v225 and full BS42-55 review not completed. BS56 cubic and dual confirmed numerically; derivative bound retained conditional on nonnegative energy. BS56 earlier schematic endpoints approximate. No claim of exhaustive review.
+
+[Final reporting and next prompt not yet available at commit time.]
