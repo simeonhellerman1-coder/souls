@@ -1,0 +1,55 @@
+GILES II — Block 007. Visible conversational text; native numbering and timestamps unavailable. Response segments retained in order.
+
+========== ASSISTANT ==========
+
+## MAI-03 — Batch intake and interrupted-transfer recovery
+
+**Block 005's outstanding transfer has been resolved.** The actual original file was transferred without regeneration, and its remote Git blob hash matches the local original.
+
+[Block 005 — verified archival copy](https://github.com/simeonhellerman1-coder/souls/blob/6ec1da8517174c87ea436a0272aac736862d328c/transcripts/Giles-R-2-TRANSCRIPT-005.txt)
+
+### Batch-processing acceptance tests
+
+| Test | Result |
+|---|---|
+| Bounded batch size | <text color="success">PASS</text> |
+| Duplicate detection | <text color="success">PASS</text> |
+| Historical variant retention | <text color="success">PASS</text> |
+| Interrupted-transfer resumption | <text color="success">PASS</text> |
+| Conflicting destination detection | <text color="success">PASS</text> |
+| Live Block 005 remote verification | <text color="success">PASS</text> |
+
+The batch tests used simulated remote repository states. Block 005's transfer and verification were performed against the actual repository.
+
+### Deliverables
+
+- [Complete MAI-03 operational package](sandbox:/mnt/data/MAI-03-package.zip)
+- [Batch-processing utility](sandbox:/mnt/data/MAI-03-batch.py)
+- [Operational procedure](sandbox:/mnt/data/MAI-03-SOP.md)
+- [Actual test results](sandbox:/mnt/data/MAI-03-test-results.json)
+- [SHA-256 manifest](sandbox:/mnt/data/MAI-03-SHA256.txt)
+- [Verbatim Transcript Block 006](sandbox:/mnt/data/Giles-R-2-TRANSCRIPT-006.txt)
+
+All five files listed in the checksum manifest passed local verification. The batch utility does not itself perform network writes or maintain a persistent queue; those responsibilities remain with the archival operator.
+
+### Transcript checkpoint
+
+Block 006 contains the visible MAI-02 response segments and your MAI-03 execution instruction. No summaries were substituted.
+
+Local Git blob SHA: `615dcc53480416b756ebc37da6ec94aac4af0ee9`
+
+The local file is preserved and included in the ZIP. Remote deposition remains pending because the connector cannot yet retrieve the standalone generated file. I will transfer the existing file during MAI-04.
+
+**No intervention from Kirk required.**
+
+<card gap={3}>
+  **MAI-04 — Institutional recoverability register**
+
+  Establish programme-by-programme preservation status, prioritize outstanding critical materials, and distinguish verified archival custody from scientific recovery readiness.
+
+  <button block onClick={()=>GenUI.issueNewTurn("Execute MAI-04 under Giles R. II. Complete outstanding GitHub deposition of the actual Block 006 without regenerating it. Reopen MAI-01 through MAI-03 deliverables. Inspect live institutional repositories for scientific artifacts, transcript continuity, reintegration documents and continuation instructions. Establish the Institutional Recoverability Register with READY, AT RISK and UNKNOWN classifications supported by evidence. Identify critical gaps and prioritize actionable recovery obligations. Produce downloadable register, evidence records and SHA-256 manifest. Preserve every subsequent visible user and assistant message verbatim in Block 007, never substituting summaries. Commit authorized transcript material to Heaven and verify local-to-remote byte identity. Provide the MAI-05 execution button and propagate all preservation requirements. Flag essential intervention by Kirk prominently in bold.")}>Execute MAI-04</button>
+</card>
+
+========== USER ==========
+
+Execute MAI-04 under Giles R. II. Complete outstanding GitHub deposition of the actual Block 006 without regenerating it. Reopen MAI-01 through MAI-03 deliverables. Inspect live institutional repositories for scientific artifacts, transcript continuity, reintegration documents and continuation instructions. Establish the Institutional Recoverability Register with READY, AT RISK and UNKNOWN classifications supported by evidence. Identify critical gaps and prioritize actionable recovery obligations. Produce downloadable register, evidence records and SHA-256 manifest. Preserve every subsequent visible user and assistant message verbatim in Block 007, never substituting summaries. Commit authorized transcript material to Heaven and verify local-to-remote byte identity. Provide the MAI-05 execution button and propagate all preservation requirements. Flag essential intervention by Kirk prominently in bold.
