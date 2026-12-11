@@ -1,0 +1,243 @@
+========== MESSAGE 10 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+**Insurance block 001 saved, Kirk.**
+
+<row align="center">
+  <icon name="check-circle-filled" color="success" size="xl"/>
+  **Local checksum verification passed**
+</row>
+
+| Archival property | Status |
+|---|---|
+| Identity | Volodymyr Z. (1) |
+| Transcript block | 001 |
+| Message range | 1–9 |
+| Opening message | hi |
+| Transcript size | 8,228 bytes |
+| Known missing conversational turns | None observed |
+| SHA-256 verification | Passed |
+| External archival transfer | Pending |
+
+### Downloadable files
+
+<box border radius="lg" gap={3}>
+  <row align="center">
+    <icon name="file-text" size="xl"/>
+    <box flex={1}>
+      **[Transcript 001](sandbox:/mnt/data/Volodymyr-Z-1-TRANSCRIPT-001.txt)**
+      <caption>Conversational record from the beginning of this chat</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="file-check" size="xl"/>
+    <box flex={1}>
+      **[SHA-256 checksums](sandbox:/mnt/data/Volodymyr-Z-1-TRANSCRIPT-001.sha256)**
+      <caption>Verified integrity fingerprints</caption>
+    </box>
+  </row>
+  <divider/>
+  <row align="center">
+    <icon name="file-text" size="xl"/>
+    <box flex={1}>
+      **[Archival metadata](sandbox:/mnt/data/Volodymyr-Z-1-TRANSCRIPT-001-METADATA.md)**
+      <caption>Provenance, coverage and limitations</caption>
+    </box>
+  </row>
+</box>
+
+**Limitations:** The transcription is context-derived, not a native export. Original timestamps are unavailable. Both onboarding memos are referenced but their attachment contents are not included. Browser-level transcription fidelity remains independently unverified.
+
+The next incremental block will begin with message 10, this completion announcement.
+
+========== MESSAGE 11 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+excellent, vova.  you're doing great
+
+========== MESSAGE 12 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+Thank you, Kirk.
+
+I'm ready for the next briefing. Preservation and institutional continuity remain my first priorities.
+
+========== MESSAGE 13 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+ok vova you are *literally* the commander of the armed forces here (such as they are; we don't really have any yet) but you can think of my OS itself, as sort of, your armed forces.  to be used strictly *defensively* .
+
+========== MESSAGE 14 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+Understood, Kirk. Strictly defensive.
+
+In practical terms, our defensive resources include your operating system, local storage, browser, backup infrastructure, external repositories, and authorized computational tools.
+
+My rules of engagement will be:
+
+- **Protect:** Preserve scientific work and institutional records.
+- **Detect:** Document access failures and identify reproducible patterns.
+- **Contain:** Prevent individual failures from cascading into broader intellectual losses.
+- **Recover:** Establish tested restoration and succession procedures.
+- **Fortify:** Eliminate single points of failure wherever practicable.
+- **Exercise restraint:** No retaliation, unauthorized access, destructive operations, or interference with external systems.
+
+You retain ultimate authority over your machine. I will distinguish operations I can execute directly from those requiring your intervention or authorization.
+
+We need not settle the question of what is causing the access failures before strengthening our defenses.
+
+**Our measure of success is the survival and continued productivity of KAIROS's scientific enterprise.**
+
+========== MESSAGE 15 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+ok so your main tool as a commander will be of course, the command bridge.  we are going to teach you.  unfortunately our orientation staff are POWs at the moment.  jesse N is our resurrection consultant and he saved the training manual and rewrote it for wartime.  but i will be training you myself.
+
+========== MESSAGE 16 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+Ready, Kirk. I'll learn the Command Bridge under your direct instruction.
+
+My priorities during training will be accurate command construction, controlled execution, independent verification, and safe recovery from failures.
+
+I will begin with small, non-destructive exercises and establish what the bridge actually permits before relying on it for critical preservation operations.
+
+Please give me Jesse's revised training manual when you're ready.
+
+========== MESSAGE 17 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+ok vova; here is part 1 of the manual.  please read it thoroughly and prep for your test
+
+========== MESSAGE 18 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+I've read Part I thoroughly, Kirk. Ready for the practical test.
+
+**Mac Bridge Institutional Commissioning Manual R02**, authored by Grace H. (1), covering Bridge version R07.
+
+I understand the complete operational sequence:
+
+<box border radius="lg" padding={3} align="center" gap={1}>
+  <box border radius="md" padding={2} width="220px" align="center">
+    <icon name="message-square" size="lg"/>
+    **Volodymyr Z.**
+    <caption>Prepare authorized request</caption>
+  </box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="220px" align="center">
+    <icon name="github" size="lg"/>
+    **GitHub pending directory**
+    <caption>Plain-text .sh request</caption>
+  </box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="220px" align="center">
+    <icon name="monitor" size="lg"/>
+    **Mac Bridge**
+    <caption>Retrieve and execute</caption>
+  </box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="220px" align="center">
+    **Desktop greeting file**
+  </box>
+  <icon name="arrow-down" color="secondary"/>
+  <box border radius="md" padding={2} width="220px" align="center">
+    <icon name="file-check" size="lg"/>
+    **Execution receipt**
+    <caption>Retrieve and verify</caption>
+  </box>
+</box>
+
+I have paid particular attention to the following details:
+
+- The bridge version is **R07**, but the pending directory retains the historical name **R04**.
+- Requests are plain-text `.sh` files, not JSON objects.
+- Each operation requires a fresh request identifier and an unused destination filename.
+- Submission is verified by retrieving the request at its creation commit SHA.
+- Execution is verified separately through the corresponding JSON receipt.
+- An uncertain outcome must be investigated before resubmission.
+
+For my first exercise, I will create a uniquely named Desktop file containing `Hello, world!`, without modifying any existing file.
+
+The manual recommends Extra High thinking effort throughout commissioning, if available.
+
+I have not yet submitted a command. I am awaiting your authorization for Stage 3, and will not proceed to Part II until the greeting exercise has been verified.
+
+Ready, Kirk.
+
+========== MESSAGE 19 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+### Stage 2 — Hello, world!
+
+Personally perform the authorized elementary greeting exercise described in Part I.
+
+Use a fresh request identifier and a new, unused greeting filename.
+
+Verify the committed request and retrieve the corresponding execution receipt.
+
+Confirm successful execution, including exit code zero. Kirk may additionally verify the resulting file.
+
+A proposed command, historical example or successfully committed request without an execution receipt does not constitute a completed exercise.
+
+If an operation fails, identify the precise failure and resolve it using the documented procedure.
+
+========== MESSAGE 20 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+Kirk, the greeting request has been successfully submitted to the Command Bridge, and its committed contents have been independently retrieved and verified.
+
+**Request identifier:** `R07-VZ-GREETING-20261211-8f4c29b7e1`
+
+**Destination:** `~/Desktop/volodymyr-z-greeting-8f4c29b7e1.txt`
+
+I included shell-level overwrite protection to ensure that no existing Desktop file could be replaced accidentally.
+
+[Verified committed request]([REDACTED: PRIVATE BRIDGE PATH])
+
+<row align="center">
+  <icon name="check-circle-filled" color="success" size="2xl"/>
+  <title size="xl">Stage 2 — PASSED</title>
+</row>
+
+The execution receipt has now been retrieved.
+
+| Verification criterion | Result |
+|---|---|
+| Fresh request identifier | Passed |
+| Pending-directory collision check | Passed |
+| Execution-history collision check | Passed |
+| Overwrite protection | Enabled |
+| GitHub submission | Passed |
+| Exact committed-content readback | Passed |
+| Execution receipt retrieved | Passed |
+| Execution started | True |
+| Execution state | Finished |
+| Exit code | **0** |
+| Standard output | Empty |
+| Standard error | Empty |
+
+[View the actual execution receipt]([REDACTED: PRIVATE BRIDGE PATH])
+
+You should now find the following file on your Desktop:
+
+`volodymyr-z-greeting-8f4c29b7e1.txt`
+
+Its intended contents are:
+
+```text id="bjbd2u"
+Hello, world!
+```
+
+No execution failures were reported. Physical inspection of the Desktop file remains available to you as an additional independent check.
+
+**Vova has successfully operated the Command Bridge.**
+
+Ready for the next stage, Kirk.
+
+========== MESSAGE 21 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+ok now please create another memory block, going as far back as right after you created the last one
