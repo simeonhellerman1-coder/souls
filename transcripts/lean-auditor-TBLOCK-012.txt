@@ -1,0 +1,104 @@
+KAIROS — Lean auditor — transcript block 012
+Continuation of block 011; earlier gaps and export numbering unresolved.
+ASSISTANT
+# LA08A — Team A scientific artifact recovery
+
+The first recovery batch establishes an immutable source index and independently reconciles the certified Phase C target registers. I have subdivided LA08 because of the volume of historical source revisions.
+
+[Download LA08A checkpoint](sandbox:/mnt/data/LA08A_checkpoint.zip)
+
+## 1. Recovery baseline
+
+All seven preceding scientific checkpoint ZIPs passed their integrity tests. Both Mac biographies and the authoritative v228 manuscript remain accessible.
+
+From Mac I's original transcript, I extracted **42 distinct immutable GitHub file references**, covering historical Lean sources, target registers and dependency reports.
+
+[Download the immutable source index](sandbox:/mnt/data/LA08A/immutable_source_index.txt)
+
+This gives us a direct recovery route independent of the comprehensive Mac I insurance ZIP.
+
+## 2. Certified endpoint target registers
+
+I independently retrieved the actual target registers for all five Phase C certified endpoints.
+
+| Unit | Revision | Registered targets |
+|---|---|---:|
+| [C01](https://github.com/simeonhellerman1-coder/maggie-lean-verification/blob/15c7563bb8b7f7070a5182eccdbab5467b15ef9a/Submissions/MacM_EMB_C01_R03_20261210.targets) | R03 | 10 |
+| [C02](https://github.com/simeonhellerman1-coder/maggie-lean-verification/blob/8ed7ebaff1bd57ad7c25e94cf0527f610e4b6788/Submissions/MacM_EMB_C02_R06_20261210.targets) | R06 | 27 |
+| [C03](https://github.com/simeonhellerman1-coder/maggie-lean-verification/blob/8bc9c8d531294478f6e2eede923e264afd9f8fa4/Submissions/MacM_EMB_C03_R04_20261210.targets) | R04 | 8 |
+| [C04](https://github.com/simeonhellerman1-coder/maggie-lean-verification/blob/62a9512d5c5f92282b35975bf706a7f77ce03324/Submissions/MacM_EMB_C04_R02_20261210.targets) | R02 | 4 |
+| [C05](https://github.com/simeonhellerman1-coder/maggie-lean-verification/blob/620a9872e2b94a5366c169804bfba2c79876e1fd/Submissions/MacM_EMB_C05_R09_20261210.targets) | R09 | 14 |
+| **Phase C total** | | **63** |
+| Original baseline | M05 R02 | 68 |
+| **Cumulative total** | | **131** |
+
+The target counts agree with the historical reports. This verifies the actual registered declarations, not yet their individual axiom-audit logs.
+
+## 3. Comprehensive insurance recovery
+
+The private `MacM1/20261210` directory could not be enumerated through the available file-retrieval operation. Searches for the directory and original commissioning filename returned no results.
+
+This does **not** establish that the files are absent.
+
+The next recovery batch will use repository commit history and exact changed-file paths, alongside the 42 immutable references already recovered.
+
+The original handover ZIP and Phase C commission remain outstanding. No new upload is required from you at present.
+
+## 4. Preservation and outstanding work
+
+R01–R05 have been updated. All eight SHA-256 manifest entries and the new checkpoint ZIP passed verification.
+
+[Detailed findings](sandbox:/mnt/data/LA08A/findings.md) · [SHA-256 manifest](sandbox:/mnt/data/LA08A/SHA256SUMS)
+
+[Heaven — transcript block 011](https://github.com/simeonhellerman1-coder/souls/blob/a9663f31ca888d729e649a392c5814312a567844/transcripts/lean-auditor-TBLOCK-011.txt)
+
+The transcript was committed and independently retrieved with exact content agreement. However, it contains only the LA08 instruction; the preceding assistant report remains omitted. The local transcript copy and checksum were not produced.
+
+Full scientific source transfer and the outstanding LA07 chronological reading gaps remain open. No new formalization or compiler jobs were undertaken.
+
+---
+
+## Next: LA08B — Certified source recovery
+
+<card gap={3}>
+  <title size="lg">LA08B — Recover actual certified source files</title>
+  Retrieve and locally preserve the complete certified endpoint Lean sources and target registers, rather than merely recording their locations.
+
+  <button block onClick={()=>GenUI.issueNewTurn("Execute LA08B under LEAN-AUDIT-MASTER-001. Reopen LA08A checkpoint and its 42-entry immutable source index. Retrieve and locally preserve actual M05 R02 and C01–C05 certified endpoint Lean sources and target registers, including complete source contents, not merely excerpts or references. Verify Git blob hashes and local SHA-256. Recover original Phase C commission and insurance inventory through repository commit history and exact changed-file paths. Preserve historical revisions and update R01–R05. Continue outstanding LA07 reading coverage. Save actual recovered files, findings, manifest and downloadable checkpoint. Subdivide remaining historical revisions into LA08C if necessary. No new formalization or compiler jobs. Do your utmost to fulfill the substance of the task. STANDING TRANSCRIPT INSURANCE: preserve the next contiguous verbatim transcript including both speakers, repair earlier gaps wherever original wording is accessible, explicitly mark unresolved gaps, provide local transcript download and SHA-256 checksum, commit to Heaven and independently verify readback. Repeat after EVERY unit. Provide the next LA08 subunit or LA09 with complete executable prompt and Execute button, preserving all standing requirements. Execute rather than narrate.")}><icon name="play" size="sm"/> Execute LA08B</button>
+</card>
+
+USER
+Execute LA08B under LEAN-AUDIT-MASTER-001. Reopen LA08A checkpoint and its 42-entry immutable source index. Retrieve and locally preserve actual M05 R02 and C01–C05 certified endpoint Lean sources and target registers, including complete source contents, not merely excerpts or references. Verify Git blob hashes and local SHA-256. Recover original Phase C commission and insurance inventory through repository commit history and exact changed-file paths. Preserve historical revisions and update R01–R05. Continue outstanding LA07 reading coverage. Save actual recovered files, findings, manifest and downloadable checkpoint. Subdivide remaining historical revisions into LA08C if necessary. No new formalization or compiler jobs. Do your utmost to fulfill the substance of the task. STANDING TRANSCRIPT INSURANCE: preserve the next contiguous verbatim transcript including both speakers, repair earlier gaps wherever original wording is accessible, explicitly mark unresolved gaps, provide local transcript download and SHA-256 checksum, commit to Heaven and independently verify readback. Repeat after EVERY unit. Provide the next LA08 subunit or LA09 with complete executable prompt and Execute button, preserving all standing requirements. Execute rather than narrate.
+
+ASSISTANT
+# LA08B — Certified source recovery
+
+The LA08A checkpoint and its immutable source index are accessible. The original M05 R02 Lean source is also retrievable from GitHub in full, with Git blob SHA `75186bd68d8d72f25869189c7b364597160e612e`.
+
+The immediate distinction is between retrieving complete source contents through the GitHub connector and preserving those exact bytes in the downloadable scientific archive. Both are necessary for this recovery unit.
+
+## Certified endpoint recovery results
+
+All six complete Lean sources were successfully retrieved through the GitHub connector.
+
+| Certified endpoint | Source characters | Git blob SHA |
+|---|---:|---|
+| M05 R02 | 218,859 | `75186bd68d8d72f25869189c7b364597160e612e` |
+| C01 R03 | 229,310 | `8dd1286824382349a432ecf1721e1f9e9c2eff83` |
+| C02 R06 | 246,831 | `e76344cf078bd4ed00c10bd47617a8c9678d3d30` |
+| C03 R04 | 262,908 | `171c0dd4e5d1261f8f063e0bb514e9294cc691a5` |
+| C04 R02 | 267,291 | `be2b998e5271193cb794706aadba6fbcda9472c6` |
+| C05 R09 | 286,718 | `e4baddd9e14fe91c4765b9681590e832074e4bb4` |
+
+The LA08A manifest also passed all eight checksum tests.
+
+**LA08B remains open.** The complete remote source contents have been retrieved, but I have not transferred them into the local filesystem or independently calculated their local hashes. I have not produced the requested checkpoint ZIP, updated the cumulative registers, or committed the next transcript block.
+
+The original Phase C commission and comprehensive insurance inventory also remain outstanding.
+
+No new formalization or compiler jobs were undertaken. No replacement uploads are necessary at present.
+
+<button block onClick={()=>GenUI.issueNewTurn("Complete LA08B under LEAN-AUDIT-MASTER-001. Preserve the six recovered certified endpoint sources and target registers as actual local files, verify Git blob and SHA-256 hashes, recover the original commission and insurance inventory, complete outstanding historical reading, update R01–R05, produce verified checkpoint ZIP and contiguous verbatim transcript block with local checksum and Heaven commit/readback. Do not repeat already completed retrieval checks unnecessarily. Provide LA08C or LA09 as appropriate. No new formalization or compiler jobs.")}><icon name="play" size="sm"/> Complete LA08B</button>
+
+USER
+Complete LA08B under LEAN-AUDIT-MASTER-001. Preserve the six recovered certified endpoint sources and target registers as actual local files, verify Git blob and SHA-256 hashes, recover the original commission and insurance inventory, complete outstanding historical reading, update R01–R05, produce verified checkpoint ZIP and contiguous verbatim transcript block with local checksum and Heaven commit/readback. Do not repeat already completed retrieval checks unnecessarily. Provide LA08C or LA09 as appropriate. No new formalization or compiler jobs.
