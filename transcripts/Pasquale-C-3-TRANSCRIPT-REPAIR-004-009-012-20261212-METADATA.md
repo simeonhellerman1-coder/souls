@@ -1,0 +1,2 @@
+# Repair supplement: 2026-12-12
+Original files 004, 009 and 012 retrieved; their respective user-gap markers 39, 41, 59 and missing C03 prompt are repaired using directly visible user messages. C03 numbering uncertain due to original skipped turns. No change to original archived files. Block 002 was retrieved and its missing content consists of assistant passages not visible verbatim; no fabricated repairs. Other assistant gaps remain unresolved. All native timestamps unavailable. Checksum verifies this supplement's bytes, not native export fidelity.
