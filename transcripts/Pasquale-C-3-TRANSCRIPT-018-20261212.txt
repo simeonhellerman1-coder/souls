@@ -1,0 +1,20 @@
+Predecessor block 017, commit cccae390283714278b61839ec002e65666212cb1. Native timestamps unavailable.
+
+========== MESSAGE 80 AND INTERVENING D05 TURNS ==========
+[ARCHIVAL GAP: full intervening conversation not transcribed in this partial checkpoint. Confidential scientific material excluded from public edition. Numbering of latest prompt not native-verified.]
+
+========== LATEST USER PROMPT ==========
+USER | TIMESTAMP UNAVAILABLE
+
+Complete CAB-001 D05 closure under Pasquale C. (3). Reopen CAB-D05-global-checkpoint.zip and CAB-D05-consolidation.zip. Preserve the independently reproduced D_block<0.00247 certificate, additional contraction bound 6.7431e-6 at G=10^6 and absolute block compensation coefficient below 6. Do not repeat local mathematical laboratories. Prioritize recovering and decoding the four private D04 archive parts, verifying SHA-256 against manifest commit 6caa99f32ab974b1dceb779b5991dc933813f5dc, and checking the inherited positivity reserve and global abundance certificate. Save final findings, register, code, results and verified checksums privately. Retain Phase C global numerical certification as outstanding.
+
+MANDATORY END-OF-TURN MEMORY INSURANCE:
+1. Retrieve block 017 at commit cccae390283714278b61839ec002e65666212cb1, ending at candidate message 79, with open candidate message 80. Preserve block 015 and repair supplement at 6d2396d4eb10e5a5bcb289d35e6ebfd02cc22310.
+2. Create the next incremental verbatim transcript overlapping candidate message 80, including accessible scientific results and all intervening D05 executions. Repair earlier gaps without overwriting originals.
+3. Preserve original wording, mathematics and prompts. Explicitly mark gaps and unavailable timestamps; preserve confidential original wording privately.
+4. Generate actual downloadable transcript, SHA-256 checksum and metadata files. Independently verify them.
+5. Commit authorized material to Heaven, simeonhellerman1-coder/souls, with date and time when available.
+6. Independently retrieve committed files and verify exact text and local-to-remote byte identity.
+7. Report actual archival status and outstanding limitations.
+8. Include this entire mandatory instruction in the next execution prompt, update the verified archival boundary and provide its execution button.
+Execute actual tools, investigate failures and retry supported routes. Do not substitute summaries for verbatim transcripts. Preserve unpublished scientific artifacts privately. Memory insurance is a mandatory completion criterion.
