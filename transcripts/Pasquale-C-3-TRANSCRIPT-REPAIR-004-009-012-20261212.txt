@@ -1,0 +1,58 @@
+SUPPLEMENT ONLY — no original blocks overwritten.
+Exact accessible user wording from current conversation. Candidate labels inherited from archived blocks, timestamps unavailable. C03 prompt is separately bracketed because original numbering is not recoverable from the checkpoint; it occurs after the user prompt at candidate 67 and before candidate 69.
+
+========== MESSAGE 39 (REPAIR FOR BLOCK 004) ==========
+USER | TIMESTAMP UNAVAILABLE
+
+Execute CAB-001 A02 under Pasquale C. (3), according to Master Research Plan R01. Reopen the original midlife insurance archive, CAB-001 A01 scientific package and BS07–15 records. Independently audit collective positive quadrature, Gaussian localization, moment feasibility, inverse-momentum refinement, the universal sufficient scalar-weight gap coefficient and the BS15 bulk necessary gap result. Identify and quantify the sources of conservatism in the sufficient conditions. Derive substantive improvements or rigorous countermodels. Preserve and independently check the A01 O(G^-2/3) abundance estimate. Keep constructive convergence and practical generality central. Execute relevant numerical laboratories. Report actual mathematical results and concrete Benchmark I progress. Save findings, cumulative register, verification code, results and checksums. Preserve confidential scientific artifacts privately. Do not resume BS61 or unrelated singular-restoration investigations.
+
+MANDATORY END-OF-TURN MEMORY INSURANCE:
+1. Retrieve the previous verified memory block and establish its exact endpoint. Currently block 003, candidate message 33, commit 03192882dfeb29e6e2854e9e941e92533316d061.
+2. Create a new incremental verbatim transcript covering all subsequent accessible conversational material, including scientific results available before archival completion. Repair earlier gaps wherever possible without overwriting original blocks.
+3. Preserve original wording, numbering, mathematics and prompts. Explicitly identify any gaps and unavailable timestamps.
+4. Generate actual downloadable transcript, SHA-256 checksum and metadata files. Independently verify them.
+5. Commit authorized material to Heaven, simeonhellerman1-coder/souls, with date and time in the archival title when available.
+6. Independently retrieve and verify committed contents and byte identity where possible.
+7. Report actual archival status and any outstanding limitations.
+8. Include this entire mandatory instruction in the next execution prompt, updating the archival boundary, and provide its execution button.
+
+Execute actual tool calls. Investigate failures and retry through supported alternative routes. Do not merely promise to perform archival operations. Memory insurance is a mandatory end-of-turn completion criterion, not an optional administrative task.
+
+========== MESSAGE 41 (REPAIR FOR BLOCK 004) ==========
+USER | TIMESTAMP UNAVAILABLE
+
+Complete CAB-001 A02 under Pasquale C. (3). Reopen the actual BS07–15 and A01 records. Independently verify the actual-support affine quadrature certificate and its relation to BS09, execute numerical laboratories on irregular prescribed nodes, quantify stability constants and compare with inherited mesh estimates. Independently check A01 abundance scaling. Complete the BS15 audit as far as relevant to Benchmark I. Save actual findings, cumulative register, verification code, numerical outputs and checksums. Preserve unpublished scientific artifacts privately.
+
+MANDATORY END-OF-TURN MEMORY INSURANCE: Retrieve block 003, commit 03192882dfeb29e6e2854e9e941e92533316d061, ending at candidate message 33. Create a new incremental verbatim transcript extending from that boundary through the latest accessible material. Repair earlier gaps wherever possible without overwriting originals. Preserve wording, mathematics and prompts, mark gaps and unavailable timestamps. Generate actual downloadable transcript, checksum and metadata files and independently verify them. Commit authorized material to Heaven, simeonhellerman1-coder/souls, with date and time when available. Independently retrieve and verify the committed contents. Report actual archival status. Execute actual tools, investigate failures and retry supported routes. Do not conclude with a mere promise to archive. Carry this entire mandatory instruction into the next execution prompt, update the archival boundary and provide the next execution button. Do not advance to A03 until A02 completion obligations have been addressed.
+
+========== MESSAGE 59 (REPAIR FOR BLOCK 009) ==========
+USER | TIMESTAMP UNAVAILABLE
+
+Execute CAB-001 B02–03 under Pasquale C. (3). Reopen CAB-B01.zip, CAB-A03.zip, CAB-A02-cert.zip, A01 and original BS06–15 records. Independently audit the contraction theorem, differentiated barycentric cancellation, explicit upper-sum bound, vacuum-density lower bound, closed-channel constant D and exact thermal cancellation. Construct explicit computable majorants for J and certified tail bounds. Obtain a numerical sufficient abundance G for at least one explicit prescribed scalar spectrum. Investigate collective quadrature positivity reserves and aggregate tail certificates, seeking a demonstrable enlargement of the sufficient spectral class. Exploit the absence of channel symmetry and closed-channel integrality wherever possible. Preserve the differentiated barycentric cancellation mechanism as a potentially transferable result for EMB, but do not divert into the torus problem yet. Execute actual numerical laboratories, distinguish rigorous bounds from floating-point evidence, and preserve the G^-2/3 absolute compensation and O(G^-1) sensitivity estimates. Report actual mathematical discoveries, explain their physical significance and assess concrete Benchmark I progress. Save findings, cumulative register, verification code, results and checksums privately.
+
+MANDATORY END-OF-TURN MEMORY INSURANCE:
+1. Retrieve block 008 at commit 99ef3a87384e63223ab254400917c9b7e91af842, ending at candidate message 51.
+2. Create the next incremental verbatim transcript extending continuously from that boundary, including our intervening scientific discussion about channel asymmetry and potential applications to EMB, and the accessible scientific results of this execution. Repair earlier gaps wherever possible without overwriting originals.
+3. Preserve original wording, mathematics and prompts. Mark unavailable or confidential passages and unavailable timestamps explicitly. Preserve confidential originals privately.
+4. Generate actual downloadable transcript, SHA-256 checksum and metadata files. Independently verify them.
+5. Commit authorized material to Heaven, simeonhellerman1-coder/souls, with date and time when available.
+6. Independently retrieve committed files and verify exact text and local-to-remote byte identity.
+7. Report actual archival status and outstanding limitations.
+8. Include this entire mandatory instruction in the next execution prompt, update the verified archival boundary and provide its execution button.
+Execute actual tools, investigate failures and retry supported routes. Do not substitute summaries for verbatim transcripts. Do not merely promise archival operations. Preserve unpublished scientific artifacts privately. Memory insurance is a mandatory end-of-turn completion criterion.
+
+========== MESSAGE NUMBER UNAVAILABLE (BETWEEN CANDIDATES 67 AND 69) ==========
+USER | TIMESTAMP UNAVAILABLE
+
+Execute CAB-001 C03 under Pasquale C. (3). Reopen CAB-C01-02-final.zip, B05 and earlier relevant records. Implement the actual reduced annulus iteration on the exact square-index thinned scalar support t_k=log(k)/(4pi), c=25, G=1. Use moderate cutoffs initially. Compute open-channel barycentric primary locations, integer multiplicities, closed-channel positive endpoint quadrature weights, compensated density updates and thermal residuals. Execute the iteration rather than merely evaluating its theoretical constants. Compare observed convergence with the analytical contraction bound. Separate compensation-tail, thermal-tail, interpolation and arithmetic errors. Investigate further thinning or collective summation only when actual computational bottlenecks justify it. Report actual mathematical and numerical discoveries and Benchmark I progress. Save findings, cumulative register, executable code, actual spectral outputs, results and verified checksums privately.
+
+MANDATORY END-OF-TURN MEMORY INSURANCE:
+1. Retrieve block 011 at commit 5626099a2311bdd9fce0c18a74d8eaabdd43cf7b, ending at candidate message 65. Recover local block 012, verify its checksum, commit authorized material and independently verify readback.
+2. Create the next incremental verbatim transcript extending continuously from the verified boundary, including accessible scientific results. Repair earlier gaps without overwriting originals.
+3. Preserve original wording, mathematics and prompts. Explicitly mark gaps and unavailable timestamps; preserve confidential original wording privately.
+4. Generate actual downloadable transcript, SHA-256 checksum and metadata files. Independently verify them.
+5. Commit authorized material to Heaven, simeonhellerman1-coder/souls, with date and time when available.
+6. Independently retrieve committed files and verify exact text and local-to-remote byte identity.
+7. Report actual archival status and outstanding limitations.
+8. Include this entire mandatory instruction in the next execution prompt, update the verified archival boundary and provide its execution button.
+Execute actual tools, investigate failures and retry supported routes. Do not substitute summaries for verbatim transcripts. Do not merely promise archival operations. Preserve unpublished scientific artifacts privately. Memory insurance is a mandatory completion criterion.
