@@ -1,0 +1,20 @@
+========== MESSAGE 48 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+[ARCHIVAL GAP: A02 certification and A03 readiness report, including block 005 and 006 archival results.]
+
+========== MESSAGE 49 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+Complete outstanding CAB-001 A02 transcript preservation obligations, then execute A03 under Pasquale C. (3). Reopen the A02 certification addendum CAB-A02-cert.zip, A01 records and original BS06 proof. Preserve the aggregate infinite-tail Lipschitz criterion C_m<=C exp(gamma m), the Lambda-infinity certificate and the G^-2/3 abundance estimate. Derive the equivalent reduced single-density annulus map, identify suitable complete weighted norm spaces and obtain explicit operator estimates or rigorous countermodels. Do not let the independent BS15 necessary-gap audit displace the constructive objective. Report actual mathematical results and Benchmark I progress. Save findings, cumulative register, verification code, numerical outputs and checksums privately.
+
+MANDATORY END-OF-TURN MEMORY INSURANCE:
+1. Retrieve block 006 at commit f17af289932c1d07aac612522faa85d4608b1962, ending at candidate message 47.
+2. Create the next incremental verbatim transcript extending continuously from that boundary, including accessible scientific results. Repair earlier gaps without overwriting originals.
+3. Preserve original wording, mathematics and prompts. Mark unavailable passages and timestamps explicitly.
+4. Generate actual downloadable transcript, SHA-256 checksum and metadata files. Independently verify them.
+5. Commit authorized material to Heaven, simeonhellerman1-coder/souls, with date and time when available.
+6. Independently retrieve committed files and verify exact text and local-to-remote byte identity.
+7. Report actual archival status and outstanding limitations.
+8. Include this entire mandatory instruction in the next execution prompt, update the verified archival boundary and provide its execution button.
+Execute actual tools, investigate failures and retry supported routes. Do not substitute summaries for verbatim transcripts. Do not merely promise archival operations. Preserve unpublished scientific artifacts privately.
