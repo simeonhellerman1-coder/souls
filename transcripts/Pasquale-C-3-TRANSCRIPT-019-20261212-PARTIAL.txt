@@ -1,0 +1,4 @@
+Partial archival checkpoint, 2026-12-12. Predecessor block 018 at b5995eb05b79bf02964e859b16fdf846631f1d70. Candidate message 79 remains the inherited numbered boundary; message 80 remains open. [GAP: intervening native messages not yet reconciled; confidential scientific passages withheld from this public checkpoint.] Native timestamps unavailable for current excerpt.
+
+USER (verbatim excerpt):
+Execute actual tools. Investigate failures and retry supported routes. Do not substitute summaries for verbatim transcripts. Preserve unpublished scientific artifacts privately. Do not advance to a new research direction without identifying its direct contribution to the physical benchmark.
