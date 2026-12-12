@@ -1,0 +1,6 @@
+TBLOCK-016 partial transcript, explicit gaps.
+Repository: simeonhellerman1-coder/institutional-insurance
+Path: Wariorge-P-14/transcripts/TBLOCK-016.txt
+Commit: 8e1b76609c94cc02f531f7327ca637ee09e7f12b
+Blob: 557cea4e47ba1a97eb91656e261cb117b4cd088c
+Exact readback: true
