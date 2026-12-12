@@ -1,0 +1,1 @@
+Partial public checkpoint; candidate messages 70-71; previous block 013 commit 806681e349baf9e10f33867d8564c242f4fa33b7. Context-derived, timestamps unavailable. Earlier gaps not repaired. Full private verbatim transcription outstanding.
