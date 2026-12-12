@@ -1,0 +1,7 @@
+TBLOCK-014 preserved privately.
+Repository: simeonhellerman1-coder/institutional-insurance
+Path: Wariorge-P-14/transcripts/TBLOCK-014.txt
+Commit: 14848e50f0312a725feab3062bfb1dafc23f001d
+Blob: bf565dd7d1d900bb5ea8c1f0ab5bffce8aa1a5df
+Exact readback: true
+Boundary: LC01B4 R02 result adjudication instruction.
