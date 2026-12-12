@@ -1,0 +1,13 @@
+========== MESSAGE 44 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+[ARCHIVAL GAP: A02 computational report and block 004 completion, not transcribed. Scientific records: CAB-001-A02-partial.zip.]
+
+========== MESSAGE 45 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+Execute CAB-001 A02 final certification under Pasquale C. (3). Reopen CAB-001-A02-partial.zip and original BS09–15 records. Compute the sharper Lambda-infinity stability constants, compare with the L2 certificates, and investigate sufficient infinite-tail bounds for the affine quadrature selection. Complete the relevant inherited proof audit. Produce actual mathematical results and numerical evidence. Save updated findings, cumulative register, code, results and checksums privately. Report concrete Benchmark I progress.
+
+MANDATORY END-OF-TURN MEMORY INSURANCE: Retrieve block 004 at commit 4d484f79adefd3af0e6807dfe2d5a2053b768bfd, ending at candidate message 43. Create a new verbatim incremental transcript extending from that endpoint, including the A02 scientific results. Repair accessible earlier gaps without overwriting original blocks. Preserve original wording, mathematics and prompts; mark unavailable passages and timestamps. Generate actual downloadable transcript, SHA-256 checksum and metadata files. Commit authorized material to Heaven and independently verify readback and byte identity where possible. Execute actual tool calls and retry supported routes. Report actual archival status. Include this entire mandatory instruction in the next execution prompt, update the archival boundary and provide its execution button. Do not advance to A03 until A02 completion obligations have been addressed.
+
+[ARCHIVAL NOTE: Current assistant scientific report not transcribed in this checkpoint; see private CAB-001-A02-final.zip for scientific findings, not a verbatim substitute.]
