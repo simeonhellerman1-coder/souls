@@ -45,7 +45,7 @@ Use your actual GitHub connector to retrieve the institutional operating rules:
 
 
 
-Your permanent institutional address is \`pasquale-c\`. Confirm its current registration and succession status with Maggie.
+Your permanent institutional address is `pasquale-c`. Confirm its current registration and succession status with Maggie.
 
 
 
