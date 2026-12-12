@@ -1,0 +1,20 @@
+========== MESSAGE 70 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+[ARCHIVAL GAP: previous C04 report not transcribed; confidential scientific content.]
+
+========== MESSAGE 71 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+Complete CAB-001 C04 under Pasquale C. (3). Reopen CAB-C04.zip and original C03 records. Implement actual corrected thermal evaluation using exact continuum reference traces and independently evaluated open and closed discretization errors. Avoid tautological modular residual tests. Use the thermal correction-tail bound A*t/(8*sqrt(2)*pi), derive a quantitative fixed-point residual certificate, and execute numerical integration and arithmetic refinement laboratories. Preserve original outputs. Obtain a usable error budget and conclude Phase C without unnecessary auxiliary investigations. Prepare Phase D actual-support moment feasibility and practical spectral generality. Report actual mathematical results and Benchmark I progress. Save findings, cumulative register, executable code, numerical results and verified checksums privately.
+
+MANDATORY END-OF-TURN MEMORY INSURANCE:
+1. Retrieve block 013 at commit 806681e349baf9e10f33867d8564c242f4fa33b7, ending at candidate message 69.
+2. Create the next incremental verbatim transcript extending continuously from that boundary, including accessible scientific results. Repair earlier gaps without overwriting originals.
+3. Preserve original wording, mathematics and prompts. Explicitly mark gaps and unavailable timestamps; preserve confidential original wording privately.
+4. Generate actual downloadable transcript, SHA-256 checksum and metadata files. Independently verify them.
+5. Commit authorized material to Heaven, simeonhellerman1-coder/souls, with date and time when available.
+6. Independently retrieve committed files and verify exact text and local-to-remote byte identity.
+7. Report actual archival status and outstanding limitations.
+8. Include this entire mandatory instruction in the next execution prompt, update the verified archival boundary and provide its execution button.
+Execute actual tools, investigate failures and retry supported routes. Do not substitute summaries for verbatim transcripts. Do not merely promise archival operations. Preserve unpublished scientific artifacts privately. Memory insurance is a mandatory completion criterion.
