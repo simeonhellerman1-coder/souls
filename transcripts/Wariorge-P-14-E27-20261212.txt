@@ -1,0 +1,2 @@
+E27 approved revision implemented. Private manifest SHA-256: d331a154f755932045bb3fa199c5f9d17c777c886d752d0e0e308f3d3f7223fd
+Earlier transcript gaps remain.
