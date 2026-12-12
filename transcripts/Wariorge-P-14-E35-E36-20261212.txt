@@ -1,0 +1,2 @@
+E35–E36 private text record checkpoint. Manifest SHA-256: 378e6fb09e4526f21f2e02ac3412c6b8228915278627ff050a7ff8e055e99e4b
+Image bytes and earlier transcript gaps remain outstanding.
