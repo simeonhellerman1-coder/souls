@@ -1,0 +1,2 @@
+E14 retained unchanged. Private archival checkpoint SHA-256: 747b5bdcd7ce0d3d45bef1a2532c37d4125cc9fb465108ef7ef9af04684bcfd6
+Coverage: partial incremental record; intervening insurance exchange outstanding.
