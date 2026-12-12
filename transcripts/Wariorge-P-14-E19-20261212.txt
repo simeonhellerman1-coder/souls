@@ -1,0 +1,2 @@
+E19 retained unchanged. Private transcript Git blob: 9b995a1f052410ed1cf1c808bbc9446b3dd3fe57
+Earlier gaps and SHA-256 verification outstanding.
