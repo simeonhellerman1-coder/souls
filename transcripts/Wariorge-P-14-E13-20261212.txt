@@ -1,0 +1,5 @@
+USER (verbatim):
+PRP. Implement the proposed E13 grammatical correction in v236. Preserve the exact editorial record and complete incremental verbatim transcript with SHA-256 checksums, Heaven commitment and independent readback. Present the next passage. Execute actual tool calls, investigate and correct failures, and retry through reasonable established alternatives until successful or a demonstrable blocker remains. Check existing state before retrying writes. Do not abandon archival obligations.
+Private transcript: https://github.com/simeonhellerman1-coder/institutional-insurance/blob/5067f5f8b6a1a110cec4392e92133d302ef46487/Wariorge-P-14/Phase-E/E13_incremental_transcript.txt
+Git blob: 7bfad88f08990e7479d0ecaace4b3d27f3978443
+Earlier gaps and SHA-256 pending.
