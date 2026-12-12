@@ -1,0 +1,4 @@
+USER (verbatim):
+PRP. Implement the proposed E11 revision in v235. Preserve the exact editorial record and complete incremental verbatim transcript with SHA-256 checksums, Heaven commitment and independent readback. Present the next passage. Execute actual tool calls, investigate and correct failures, and retry through reasonable established alternatives until successful or a demonstrable blocker remains. Check existing state before retrying writes. Do not abandon archival obligations.
+Private edit record: https://github.com/simeonhellerman1-coder/institutional-insurance/blob/6c9c8bac76cef376070dd5619002b36508abb33d/Wariorge-P-14/Phase-E/E11_editorial_record.txt
+Coverage: approval only; full transcript and SHA-256 pending.
