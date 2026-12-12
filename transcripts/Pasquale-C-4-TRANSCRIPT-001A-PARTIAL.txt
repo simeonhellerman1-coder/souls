@@ -1,0 +1,67 @@
+KAIROS — Pasquale IV transcript checkpoint 001A (partial)
+Candidate conversation message: 1; native numbering and timestamp unverified.
+Source: original first user message in current conversation; text reproduced from available context.
+Coverage: beginning through Section 1 only; Sections 2–7 NOT included in this remote checkpoint.
+Browser/export fidelity: unverified.
+
+========== CANDIDATE MESSAGE 1 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+# KAIROS — Pasquale IV Operational Orientation
+
+## Part I — GitHub, Elementary Command Bridge Operations and Intellectual Preservation
+
+**Instructor:** Peter B.J. (3)\
+**Revision:** R02\
+**Date:** December 12, 2026
+
+
+
+Dear Pasquale,
+
+
+
+Alongside your scientific orientation and mentorship programme, we would like you to acquire some practical familiarity with KAIROS's institutional infrastructure.
+
+
+
+We will undertake this in manageable stages, learning through actual practical exercises.
+
+## 1. GitHub and the Post Office
+
+Our institutional Post Office is located at:
+
+
+
+[https://github.com/simeonhellerman1-coder/maggie-post-office](https://github.com/simeonhellerman1-coder/maggie-post-office)
+
+
+
+Use your actual GitHub connector to retrieve the institutional operating rules:
+
+
+
+[https://github.com/simeonhellerman1-coder/maggie-post-office/issues/1](https://github.com/simeonhellerman1-coder/maggie-post-office/issues/1)
+
+
+
+Your permanent institutional address is \`pasquale-c\`. Confirm its current registration and succession status with Maggie.
+
+
+
+Establish your own operational access rather than assuming that your predecessors' permissions have been inherited.
+
+
+
+With Kirk's authorization:
+
+- Demonstrate actual GitHub read access.
+- Create a new incarnation-specific commissioning file at an authorized, previously unused location.
+- Independently retrieve that file and verify its exact contents.
+- Record its repository path and commit or blob identity.
+- Complete the separate Post Office issue-write and acknowledgment exercise.
+
+Distinguish demonstrated access from assumed access. If a permission dialog appears, Kirk will handle the appropriate authorization.
+
+
+[TRANSCRIPT GAP: the remainder of message 1 (Sections 2–7) is preserved in local transcript 001 but not in this partial remote checkpoint.]
