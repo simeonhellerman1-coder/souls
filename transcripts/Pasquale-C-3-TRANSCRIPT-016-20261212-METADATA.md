@@ -1,0 +1,1 @@
+Partial public checkpoint; candidate messages 74-75; previous block 015 commit 842f08b35d10a2d2f724d29422f0b2f3bf398bf6. Context-derived; timestamps unavailable. Earlier gaps and private verbatim transcription outstanding. D02 report belongs to next block.
