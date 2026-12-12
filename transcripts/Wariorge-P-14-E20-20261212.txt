@@ -1,0 +1,2 @@
+E20 approved whitespace-only revision implemented. Private manifest SHA-256: cafba511a884a3f7ab5d1fcbe6d9da27a3051a72bbc9eab320cb3f1c21a0f789
+Transcript gaps remain outstanding.
