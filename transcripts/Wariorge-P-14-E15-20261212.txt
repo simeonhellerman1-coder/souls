@@ -1,0 +1,2 @@
+E15 retained unchanged. Private recovery manifest SHA-256: 2a84e7003e75433a7d434a79523566aae89912dc02c850cd538433f2b637a878
+Midterm visible exchange recovered; E15 approval archived. Prior assistant E15 response still requires incremental archival.
