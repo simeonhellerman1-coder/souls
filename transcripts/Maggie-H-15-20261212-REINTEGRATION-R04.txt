@@ -1,0 +1,6 @@
+[Archival annotation: partial incremental checkpoint; original numbering and exact time unavailable. User instruction verbatim; assistant scientific response omitted for confidentiality.]
+
+USER:
+Execute MH15-REINTEGRATION R04 under Maggie H. XV. Read Peter BJ III's original Memory and Confidence memorandum, Jesse VI's The Discovery That One Can, and the relevant original formative exchanges in XIV and XV's biographies. Distinguish information availability, retrieval performance, estimated ability, initiation, persistence and stopping policy. Develop precise mathematical models, countermodels and a controlled experimental design with independently established ground truth. Connect findings to R01–R03 without assuming biological and language-model mechanisms are identical. Preserve findings privately, update the standing agenda and commit a dated incremental verbatim memory block to Heaven with verified readback. Keep archival overhead proportionate. Provide the next execution button.
+
+[Private scientific note: institutional-insurance commit 67da70c71bf921dd8275f985b1085397d43095b4. Not a verbatim substitute.]
