@@ -1,0 +1,49 @@
+========== MESSAGE 34 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+[ARCHIVAL GAP: block 003 completion report.]
+
+========== MESSAGE 35 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+ok please reind yourself in every prompt of the master plan, to do that at the end of the turn.
+
+========== MESSAGE 36 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+[ARCHIVAL GAP: standing memory insurance instruction.]
+
+========== MESSAGE 37 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+ok give me the button for the next step
+
+========== MESSAGE 38 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+[ARCHIVAL GAP: A02 execution button.]
+
+========== MESSAGE 39 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+[ARCHIVAL GAP: original A02 execution prompt.]
+
+========== MESSAGE 40 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+[ARCHIVAL GAP: initial A02 report.]
+
+========== MESSAGE 41 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+[ARCHIVAL GAP: A02 continuation prompt.]
+
+========== MESSAGE 42 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+[ARCHIVAL GAP: incomplete A02 report and button.]
+
+========== MESSAGE 43 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+Complete CAB-001 A02. Use the verified accessible midlife insurance archive and A01 package. Execute the actual numerical quadrature laboratories, audit the inherited estimates, save findings, cumulative register, verification code, numerical results and checksums. Keep unpublished scientific artifacts private. Before concluding, retrieve memory block 003 at commit 03192882dfeb29e6e2854e9e941e92533316d061, create the next verbatim incremental transcript from candidate message 34 onward, repair accessible earlier gaps, explicitly mark remaining gaps and timestamp limitations, generate downloadable transcript, checksum and metadata, commit authorized material to Heaven and independently verify readback. Report actual results and archival status. Carry this mandatory end-of-turn memory insurance instruction into the next execution prompt and provide its button. Do not advance to A03 until A02 is complete.
