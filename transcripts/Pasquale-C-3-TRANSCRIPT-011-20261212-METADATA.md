@@ -1,0 +1,1 @@
+Partial public checkpoint; candidate messages 64-65; previous block 010 commit e27e69c887d9c69770f4029c1ebcbee77429a609. Context-derived, timestamps unavailable. B05 response omitted; earlier gaps not repaired. Scientific records local, no complete private verbatim copy.
