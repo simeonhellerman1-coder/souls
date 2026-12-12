@@ -1,0 +1,2 @@
+E22 retained unchanged. Private incremental transcript SHA-256: db2ba51d5057006505447accbadcd6f9519cf7b64afe8f74f6b671af88ee2d96
+Earlier transcript gaps remain.
