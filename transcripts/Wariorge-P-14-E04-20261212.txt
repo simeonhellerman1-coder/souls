@@ -1,0 +1,4 @@
+USER (verbatim):
+PRP. Remove 'some' as proposed in E04, producing v233. Preserve the exact editorial record and incremental verbatim transcript, commit authorized material to Heaven with independent readback, and present the next passage. Execute actual tool calls and investigate and reasonably retry failures.
+Private editorial record: https://github.com/simeonhellerman1-coder/institutional-insurance/blob/3edd0a57bce0130a3c6bb0526f3252bdeb7059c2/Wariorge-P-14/Phase-E/E04_editorial_record.txt
+Coverage: user approval only; preceding assistant message and earlier gaps not included.
