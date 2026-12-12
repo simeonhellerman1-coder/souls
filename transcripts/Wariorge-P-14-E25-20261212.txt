@@ -1,0 +1,2 @@
+E25 retained unchanged. Private incremental transcript SHA-256: 92dd4ee7aa7f2398aac447ea2265671eca2d06e1526029edef80f2a6252d14a8
+Earlier transcript gaps remain.
