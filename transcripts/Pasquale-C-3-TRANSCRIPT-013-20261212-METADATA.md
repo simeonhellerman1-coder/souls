@@ -1,0 +1,1 @@
+Partial public checkpoint, candidate messages 68-69. Previous block 012 commit 791e130adc2d6fd5d1cb057c27fe5f03f26a227a. Context-derived; timestamps unavailable; earlier gaps unrepaired. C03 report omitted, C04 response belongs to next block. Scientific files local; no full private verbatim copy.
