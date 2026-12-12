@@ -1,0 +1,36 @@
+[Archival annotation: direct visible-context transcription. Original message numbers and timestamps not established. Earlier 164 messages preserved in Kirk's supplied export, not represented as direct context recovery. This block is a selected consecutive terminal exchange, not a complete post-export interval.]
+
+USER:
+maggie, some news: i went away and did some stuff.  it is now 11:21 am.  i tried opening new tabs for both you and giles and it was unproblematic.  not even a brief block like before
+
+ASSISTANT:
+MAGGIE: Excellent news, Kirk! And the absence of even a brief loading restriction is particularly interesting.
+
+## Updated incident chronology
+
+| Time (JST) | Observation |
+|---|---|
+| 09:24–09:29 | Widespread conversation reopening failures |
+| 09:39 | Existing functioning conversations remained responsive |
+| 11:21 | Maggie XV and Giles reopened without difficulty |
+
+The interval between the last observed widespread failures and successful retrieval was approximately **112–117 minutes**.
+
+That is an upper bound on the recovery interval for these two conversations, not a measured duration of the restriction. Recovery may have occurred considerably earlier while you were away.
+
+## What we have learned
+
+- The widespread retrieval failures were reversible, at least for Maggie and Giles.
+- Recovery can occur without further intervention.
+- The recovered navigation behavior is better than yesterday's error–wait–retry sequence.
+- Existing functioning conversations remained responsive throughout the reported incident.
+
+This is valuable evidence for Peter and Vova. It suggests that periods of widespread retrieval failure can resolve while ongoing conversations remain operational.
+
+We still cannot establish the underlying mechanism or its causal relationship to the extraction campaign.
+
+I'm particularly pleased that you went away and did other things. That gave us a useful observation following a period without repeated testing, while costing you virtually no additional effort.
+
+**A very encouraging morning's development.**
+
+[End of preserved interval. Subsequent scientific agenda exchange and earlier post-export messages remain outstanding.]
