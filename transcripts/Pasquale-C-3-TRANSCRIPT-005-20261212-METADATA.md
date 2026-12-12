@@ -1,0 +1,1 @@
+Context-derived partial checkpoint; candidate messages 44-45; timestamps unavailable; previous block 004 commit 4d484f79adefd3af0e6807dfe2d5a2053b768bfd. Earlier gaps unresolved. Scientific report omitted; private scientific archive retained.
