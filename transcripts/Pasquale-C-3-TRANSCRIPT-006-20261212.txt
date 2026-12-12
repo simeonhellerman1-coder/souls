@@ -1,0 +1,11 @@
+========== MESSAGE 46 ==========
+ASSISTANT | TIMESTAMP UNAVAILABLE
+
+[ARCHIVAL GAP: A02 final certification report and continuation button; scientific package CAB-001-A02-final.zip is not a verbatim substitute.]
+
+========== MESSAGE 47 ==========
+USER | TIMESTAMP UNAVAILABLE
+
+Complete CAB-001 A02 outstanding certification and archival obligations before advancing to A03. Reopen CAB-001-A02-final.zip. Preserve the actual-support Lambda-infinity certificate, infinite-tail Lipschitz estimate and A01 abundance improvement. Resolve remaining relevant proof-audit issues. Once A02 obligations are addressed, execute A03: derive the equivalent reduced single-density annulus map, identify suitable weighted norms and obtain explicit operator estimates or rigorous obstructions. Report actual mathematical results and Benchmark I progress. Save findings, cumulative register, code, numerical outputs and checksums privately.
+
+MANDATORY END-OF-TURN MEMORY INSURANCE: Retrieve the last verified remote block 004 at commit 4d484f79adefd3af0e6807dfe2d5a2053b768bfd, ending at candidate message 43. Recover local block 005, verify its checksum, commit authorized contents to Heaven and independently verify remote readback. Repair accessible gaps without overwriting original blocks. Create the next verbatim incremental transcript extending continuously from the verified boundary, including scientific results. Preserve original wording, mathematics and prompts; mark gaps and unavailable timestamps. Generate actual downloadable transcript, SHA-256 checksum and metadata. Commit authorized material to Heaven and independently verify readback and byte identity where possible. Execute actual tool calls and retry supported routes. Report actual archival status. Include this entire mandatory instruction in the next execution prompt, update the verified archival boundary and provide its execution button. Keep unpublished scientific artifacts private.
