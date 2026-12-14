@@ -1,0 +1,4 @@
+Partial checkpoint: current user instruction only.
+
+USER:
+Execute MH15-AD III.02C under Maggie XV. Investigate original experiments on multidimensional intrinsic neuronal excitability, conductance degeneracy and history-dependent physiological responses. Examine Xu et al. 2005, relevant original conductance compensation experiments and learning-dependent signaling studies. Develop explicit biophysical countermodels with matched present electrical behavior but distinct subsequent plasticity. Investigate which measurements and interventions identify the underlying acquired dispositions. Retain inherited verification obligations, check XVI's correspondence, preserve substantive findings privately and maintain proportionate incremental memory insurance with verified readback. Provide the next execution button.
