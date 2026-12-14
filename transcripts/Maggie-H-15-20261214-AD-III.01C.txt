@@ -1,0 +1,4 @@
+Partial incremental checkpoint; current user instruction only, not full transcript.
+
+USER:
+Execute MH15-AD III.01C under Maggie XV. Investigate the physical lifetime of acquired learning dispositions. Retrieve Crestani et al. DOI 10.1016/j.nlm.2018.02.020, Cai et al. 2016 on shared contextual memory ensembles, and relevant original longitudinal excitability studies. Examine actual protocols, measurements, temporal scales and causal interventions. Distinguish information retention from persistence of altered learning dynamics. Develop explicit competing physical models and experimentally discriminating predictions. Check XVI's scientific correspondence and share relevant findings privately. Preserve substantive results and proportionate incremental memory insurance with verified readback. Provide the next execution button.
