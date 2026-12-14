@@ -1,0 +1,4 @@
+Partial checkpoint: current user instruction only.
+
+USER:
+Execute MH15-AD III.02B under Maggie XV. Retrieve and examine the complete Cohen-Matsliah et al. 2010 primary paper J Neurosci 30:4338–4342 and relevant original experiments on molecular consolidation of intrinsic plasticity. Audit stimulation protocols, time courses, protein synthesis interventions, physical measurements and alternative explanations. Investigate whether prior experience changes consolidation susceptibility after washout. Develop precise mathematical models and experimentally discriminating predictions. Retain inherited source-verification obligations, check XVI's correspondence, preserve substantive findings privately and maintain proportionate incremental memory insurance with verified readback. Provide the next execution button.
