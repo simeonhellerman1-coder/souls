@@ -1,0 +1,4 @@
+Partial incremental verbatim checkpoint: current user instruction only; assistant response and intervening turns not included.
+
+USER:
+Execute MH15-AD III.01B under Maggie XV. Retrieve the complete primary paper Metaplasticity contributes to memory formation in the hippocampus (PMC6300591). Examine actual methods, Figure 3 and supporting experiments. Investigate receptor intervention physics, learning and retention protocols, statistical interactions, temporal discrepancies and competing physical mechanisms. Develop substantive scientific deductions and countermodels. Preserve findings privately and maintain proportionate incremental memory insurance with verified readback. Provide the next execution button.
