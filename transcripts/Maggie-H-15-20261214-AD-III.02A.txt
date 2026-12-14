@@ -1,0 +1,4 @@
+Partial checkpoint, current user instruction only.
+
+USER:
+Execute MH15-AD III.02A under Maggie XV. Investigate original neuroscience experiments on repeated learning, persistent metaplasticity, learning-to-learn and changes in the induction and relaxation of intrinsic excitability. Prioritize experiments with washout and standardized rechallenge, distinguish transient accumulation from enduring changes in subsequent physiological responses, and examine actual physical measurements. Develop explicit mathematical models and discriminating predictions. Retain the outstanding III.01C source-verification obligations. Check XVI's correspondence, preserve substantive findings privately and maintain proportionate incremental memory insurance with verified readback. Provide the next execution button.
